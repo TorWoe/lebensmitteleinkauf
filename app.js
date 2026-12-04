@@ -1417,20 +1417,52 @@
     }
   }
 
-  function selectedFilterValues(select) {
-    if (select.options[0].selected) select.selectedIndex = -1;
-    return Array.from(select.selectedOptions, (option) => option.value);
+  function selectedFilterValues(filter) {
+    return Array.from(filter.querySelectorAll("input:checked"), (input) => input.value);
+  }
+
+  function updateFilterCount(filter) {
+    const count = selectedFilterValues(filter).length;
+    filter.querySelector("small").textContent = count ? ` (${count})` : "";
+    filter.querySelector("[data-clear]").disabled = !count;
+  }
+
+  function setFilterValues(filter, values = []) {
+    filter.querySelectorAll("input").forEach((input) => {
+      input.checked = values.includes(input.value);
+    });
+    updateFilterCount(filter);
   }
 
   function populateFilters() {
     const categories = [...new Set(foods.map((food) => food.category))]
       .sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" }));
-    const categoryOptions = categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("");
-    dom.categoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
-    dom.mealCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
-    dom.bookmarkCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
-    dom.shareCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
-    dom.recipeCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
+    const rows = categories.map((category) => `<label><input type="checkbox" value="${escapeHtml(category)}"> ${escapeHtml(category)}</label>`).join("");
+    const filters = document.querySelectorAll(".choice-filter");
+    filters.forEach((filter) => {
+      const options = filter.querySelector(".choice-options");
+      if (!options.children.length) options.innerHTML = rows;
+      updateFilterCount(filter);
+      filter.addEventListener("change", () => updateFilterCount(filter));
+      filter.querySelector("[data-clear]").addEventListener("click", () => {
+        setFilterValues(filter);
+        filter.dispatchEvent(new Event("change"));
+        filter.querySelector("input").focus();
+      });
+      const close = () => {
+        filter.open = false;
+        filter.querySelector("summary").focus();
+      };
+      filter.querySelector("[data-close]").addEventListener("click", close);
+      filter.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && filter.open) close();
+      });
+    });
+    document.addEventListener("click", (event) => {
+      filters.forEach((filter) => {
+        if (filter.open && !filter.contains(event.target)) filter.open = false;
+      });
+    });
   }
 
   function populateRecipeItemFilter() {
@@ -1580,9 +1612,9 @@
     state.limit = window.innerWidth < 680 ? 18 : 28;
 
     dom.searchInput.value = "";
-    dom.categoryFilter.selectedIndex = -1;
-    dom.scoreFilter.selectedIndex = -1;
-    dom.priorityFilter.selectedIndex = -1;
+    setFilterValues(dom.categoryFilter);
+    setFilterValues(dom.scoreFilter);
+    setFilterValues(dom.priorityFilter);
 
     renderFoods();
   }
@@ -1594,7 +1626,7 @@
 
     dom.mealSearchInput.value = "";
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = -1;
+    setFilterValues(dom.mealCategoryFilter);
 
     renderMeals();
   }
@@ -1605,7 +1637,7 @@
     state.recipeItemKey = "";
 
     dom.recipeSearchInput.value = "";
-    dom.recipeCategoryFilter.selectedIndex = -1;
+    setFilterValues(dom.recipeCategoryFilter);
     dom.recipeItemFilter.selectedIndex = 0;
 
     renderRecipeOverview();
@@ -2068,11 +2100,11 @@
 
     dom.searchInput.value = term;
     dom.mealSearchInput.value = term;
-    dom.categoryFilter.selectedIndex = -1;
-    dom.scoreFilter.selectedIndex = -1;
-    dom.priorityFilter.selectedIndex = -1;
+    setFilterValues(dom.categoryFilter);
+    setFilterValues(dom.scoreFilter);
+    setFilterValues(dom.priorityFilter);
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = -1;
+    setFilterValues(dom.mealCategoryFilter);
 
     renderFoods();
     renderMeals();
@@ -2090,7 +2122,7 @@
 
     dom.mealSearchInput.value = term;
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = -1;
+    setFilterValues(dom.mealCategoryFilter);
 
     renderMeals();
     setView("meals");
@@ -2983,7 +3015,7 @@
     });
     document.querySelector("#showTopRated").addEventListener("click", () => {
       state.score = ["5"];
-      dom.scoreFilter.value = "5";
+      setFilterValues(dom.scoreFilter, ["5"]);
       renderFoods();
       document.querySelector("#catalogTitle").scrollIntoView({ behavior: "smooth", block: "start" });
     });

@@ -132,33 +132,33 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
                   <button class="all-foods-button" id="allFoodsButton" type="button">Alle Lebensmittel</button>
                 </div>
                 <div class="filter-row">
-                  <label>
-                    <span>Kategorie</span>
-                    <select id="categoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                      <option value="">Alle Kategorien</option>
-                    </select>
-                  </label>
-                  <label>
-                    <span>Sättigung</span>
-                    <select id="scoreFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                      <option value="">Sättigungsgrad</option>
-                      <option value="5">Score 5 · sehr hoch</option>
-                      <option value="4">Score 4 · hoch</option>
-                      <option value="3">Score 3 · mittel</option>
-                      <option value="2">Score 2 · niedrig bis mittel</option>
-                      <option value="1">Score 1 · niedrig</option>
-                    </select>
-                  </label>
-                  <label>
-                    <span>Priorität</span>
-                    <select id="priorityFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                      <option value="">Empfehlenswert</option>
-                      <option value="sehr hoch">Sehr hoch</option>
-                      <option value="hoch">Hoch</option>
-                      <option value="mittel">Mittel</option>
-                      <option value="niedrig">Niedrig</option>
-                    </select>
-                  </label>
+                  <details class="choice-filter" id="categoryFilter">
+                <summary>Alle Kategorien<small></small></summary>
+                <div class="choice-options">
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
+                  <details class="choice-filter" id="scoreFilter">
+                <summary>Sättigungsgrad<small></small></summary>
+                <div class="choice-options">
+                  <label><input type="checkbox" value="5"> Score 5 · sehr hoch</label>
+                  <label><input type="checkbox" value="4"> Score 4 · hoch</label>
+                  <label><input type="checkbox" value="3"> Score 3 · mittel</label>
+                  <label><input type="checkbox" value="2"> Score 2 · niedrig bis mittel</label>
+                  <label><input type="checkbox" value="1"> Score 1 · niedrig</label>
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
+                  <details class="choice-filter" id="priorityFilter">
+                <summary>Empfehlenswert<small></small></summary>
+                <div class="choice-options">
+                  <label><input type="checkbox" value="sehr hoch"> Sehr hoch</label>
+                  <label><input type="checkbox" value="hoch"> Hoch</label>
+                  <label><input type="checkbox" value="mittel"> Mittel</label>
+                  <label><input type="checkbox" value="niedrig"> Niedrig</label>
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
                   <button class="reset-button" id="resetFilters" type="button">Zurücksetzen</button>
                 </div>
               </div>
@@ -214,12 +214,12 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
                   <option value="kalt">Kalt</option>
                 </select>
               </label>
-              <label class="meal-category-control" for="mealCategoryFilter">
-                <span class="sr-only">Kategorie für Mahlzeiten</span>
-                <select id="mealCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                  <option value="">Alle Kategorien</option>
-                </select>
-              </label>
+              <details class="choice-filter" id="mealCategoryFilter">
+                <summary>Alle Kategorien<small></small></summary>
+                <div class="choice-options">
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
               <button class="reset-button meal-reset-button" id="resetMealFilters" type="button">Zurücksetzen</button>
             </div>
             <div class="meal-result-count" id="mealResultCount" aria-live="polite" hidden></div>
@@ -241,12 +241,12 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
               <input id="recipeSearchInput" type="search" placeholder="Rezepte, Lebensmittel oder Anmerkungen suchen …" autocomplete="off" />
             </label>
             <div class="recipe-filter-row">
-              <label>
-                <span class="sr-only">Kategorie für eigene Rezepte</span>
-                <select id="recipeCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                  <option value="">Alle Kategorien</option>
-                </select>
-              </label>
+              <details class="choice-filter" id="recipeCategoryFilter">
+                <summary>Alle Kategorien<small></small></summary>
+                <div class="choice-options">
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
               <label>
                 <span class="sr-only">Mahlzeit oder Lebensmittel für eigene Rezepte</span>
                 <select id="recipeItemFilter">
@@ -294,12 +294,12 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
           </div>
 
           <div class="recipe-filter-row">
-            <label>
-              <span class="sr-only">Kategorie für Lesezeichen</span>
-              <select id="bookmarkCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                <option value="">Alle Kategorien</option>
-              </select>
-            </label>
+            <details class="choice-filter" id="bookmarkCategoryFilter">
+                <summary>Alle Kategorien<small></small></summary>
+                <div class="choice-options">
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
           </div>
 
           <section class="bookmark-section" aria-labelledby="bookmarkedMealsTitle">
@@ -371,12 +371,12 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
             <p>Hier erscheinen Mahlzeiten und Lebensmittel, deren Teilen-Link du erstellt oder geöffnet hast. Der Link führt direkt zum passenden Eintrag.</p>
           </div>
           <div class="recipe-filter-row">
-            <label>
-              <span class="sr-only">Kategorie für Teilen</span>
-              <select id="shareCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
-                <option value="">Alle Kategorien</option>
-              </select>
-            </label>
+            <details class="choice-filter" id="shareCategoryFilter">
+                <summary>Alle Kategorien<small></small></summary>
+                <div class="choice-options">
+                </div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
           </div>
 
           <section class="bookmark-section" aria-labelledby="sharedMealsTitle">
