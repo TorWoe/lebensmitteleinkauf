@@ -2600,7 +2600,7 @@ dialog::backdrop { background: rgba(6, 31, 20, 0.52); backdrop-filter: blur(4px)
 .choice-filter[open] { grid-column: 1 / -1; }
 .choice-options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   padding: 0 8px;
 }
 .choice-options label {
