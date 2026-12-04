@@ -151,13 +151,13 @@
     search: "",
     mealSearch: "",
     mealType: "",
-    mealCategory: "",
+    mealCategory: [],
     recipeSearch: "",
-    recipeCategory: "",
+    recipeCategory: [],
     recipeItemKey: "",
-    category: "",
-    score: "",
-    priority: "",
+    category: [],
+    score: [],
+    priority: [],
     limit: window.innerWidth < 680 ? 18 : 28,
     selected: new Set(localSnapshot.selected),
     bookmarkedFoods: new Set(localSnapshot.bookmarkedFoodIds),
@@ -222,6 +222,8 @@
     activeFilters: document.querySelector("#activeFilters"),
     mealResultCount: document.querySelector("#mealResultCount"),
     recipeSearchInput: document.querySelector("#recipeSearchInput"),
+    bookmarkCategoryFilter: document.querySelector("#bookmarkCategoryFilter"),
+    shareCategoryFilter: document.querySelector("#shareCategoryFilter"),
     recipeCategoryFilter: document.querySelector("#recipeCategoryFilter"),
     recipeItemFilter: document.querySelector("#recipeItemFilter"),
     resetRecipeFilters: document.querySelector("#resetRecipeFilters"),
@@ -1415,12 +1417,19 @@
     }
   }
 
+  function selectedFilterValues(select) {
+    if (select.options[0].selected) select.selectedIndex = -1;
+    return Array.from(select.selectedOptions, (option) => option.value);
+  }
+
   function populateFilters() {
     const categories = [...new Set(foods.map((food) => food.category))]
       .sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" }));
     const categoryOptions = categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`).join("");
     dom.categoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
     dom.mealCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
+    dom.bookmarkCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
+    dom.shareCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
     dom.recipeCategoryFilter.insertAdjacentHTML("beforeend", categoryOptions);
   }
 
@@ -1455,9 +1464,9 @@
     return foods.filter((food) => {
       const searchable = `${food.name} ${food.category} ${food.subcategory} ${food.compounds} ${food.benefit}`.toLocaleLowerCase("de");
       return (!term || searchable.includes(term))
-        && (!state.category || food.category === state.category)
-        && (!state.score || food.score === Number(state.score))
-        && (!state.priority || food.priority.toLocaleLowerCase("de") === state.priority);
+        && (!state.category.length || state.category.includes(food.category))
+        && (!state.score.length || state.score.includes(String(food.score)))
+        && (!state.priority.length || state.priority.includes(food.priority.toLocaleLowerCase("de")));
     });
   }
 
@@ -1555,9 +1564,9 @@
   function renderActiveFilters(resultCount) {
     const chips = [];
     if (state.search) chips.push(`Suche: ${state.search}`);
-    if (state.category) chips.push(state.category);
-    if (state.score) chips.push(`Score ${state.score}`);
-    if (state.priority) chips.push(`Priorität: ${state.priority}`);
+    chips.push(...state.category);
+    chips.push(...state.score.map((value) => `Score ${value}`));
+    chips.push(...state.priority.map((value) => `Priorität: ${value}`));
     dom.activeFilters.innerHTML = chips.length
       ? `${chips.map((chip) => `<span class="filter-chip">${escapeHtml(chip)}</span>`).join("")}<span class="filter-result-count">${resultCount} ${resultCount === 1 ? "Eintrag" : "Einträge"}</span>`
       : "";
@@ -1565,15 +1574,15 @@
 
   function resetFoodFilters() {
     state.search = "";
-    state.category = "";
-    state.score = "";
-    state.priority = "";
+    state.category = [];
+    state.score = [];
+    state.priority = [];
     state.limit = window.innerWidth < 680 ? 18 : 28;
 
     dom.searchInput.value = "";
-    dom.categoryFilter.selectedIndex = 0;
-    dom.scoreFilter.selectedIndex = 0;
-    dom.priorityFilter.selectedIndex = 0;
+    dom.categoryFilter.selectedIndex = -1;
+    dom.scoreFilter.selectedIndex = -1;
+    dom.priorityFilter.selectedIndex = -1;
 
     renderFoods();
   }
@@ -1581,22 +1590,22 @@
   function resetMealFilters() {
     state.mealSearch = "";
     state.mealType = "";
-    state.mealCategory = "";
+    state.mealCategory = [];
 
     dom.mealSearchInput.value = "";
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = 0;
+    dom.mealCategoryFilter.selectedIndex = -1;
 
     renderMeals();
   }
 
   function resetRecipeFilters() {
     state.recipeSearch = "";
-    state.recipeCategory = "";
+    state.recipeCategory = [];
     state.recipeItemKey = "";
 
     dom.recipeSearchInput.value = "";
-    dom.recipeCategoryFilter.selectedIndex = 0;
+    dom.recipeCategoryFilter.selectedIndex = -1;
     dom.recipeItemFilter.selectedIndex = 0;
 
     renderRecipeOverview();
@@ -2050,20 +2059,20 @@
 
     state.search = term;
     state.mealSearch = term;
-    state.category = "";
-    state.score = "";
-    state.priority = "";
+    state.category = [];
+    state.score = [];
+    state.priority = [];
     state.mealType = "";
-    state.mealCategory = "";
+    state.mealCategory = [];
     state.limit = window.innerWidth < 680 ? 18 : 28;
 
     dom.searchInput.value = term;
     dom.mealSearchInput.value = term;
-    dom.categoryFilter.selectedIndex = 0;
-    dom.scoreFilter.selectedIndex = 0;
-    dom.priorityFilter.selectedIndex = 0;
+    dom.categoryFilter.selectedIndex = -1;
+    dom.scoreFilter.selectedIndex = -1;
+    dom.priorityFilter.selectedIndex = -1;
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = 0;
+    dom.mealCategoryFilter.selectedIndex = -1;
 
     renderFoods();
     renderMeals();
@@ -2077,11 +2086,11 @@
 
     state.mealSearch = term;
     state.mealType = "";
-    state.mealCategory = "";
+    state.mealCategory = [];
 
     dom.mealSearchInput.value = term;
     dom.mealTypeFilter.selectedIndex = 0;
-    dom.mealCategoryFilter.selectedIndex = 0;
+    dom.mealCategoryFilter.selectedIndex = -1;
 
     renderMeals();
     setView("meals");
@@ -2167,11 +2176,11 @@
         const ingredientFoods = mealIngredientFoods(meal);
         return (!term || searchable.includes(term))
           && (!state.mealType || mealType === state.mealType)
-          && (!state.mealCategory || ingredientFoods.some((food) => food.category === state.mealCategory));
+          && (!state.mealCategory.length || ingredientFoods.some((food) => state.mealCategory.includes(food.category)));
       })
       .reverse();
 
-    const hasActiveMealFilter = Boolean(state.mealSearch || state.mealType || state.mealCategory);
+    const hasActiveMealFilter = Boolean(state.mealSearch || state.mealType || state.mealCategory.length);
     dom.mealResultCount.hidden = !hasActiveMealFilter;
     dom.mealResultCount.textContent = hasActiveMealFilter
       ? `${visibleMeals.length} ${visibleMeals.length === 1 ? "Mahlzeit" : "Mahlzeiten"}`
@@ -2183,21 +2192,26 @@
   }
 
   function renderBookmarks() {
+    const category = selectedFilterValues(dom.bookmarkCategoryFilter);
     const bookmarkedMeals = meals
-      .filter((meal) => state.bookmarkedMeals.has(meal.id))
+      .filter((meal) => state.bookmarkedMeals.has(meal.id)
+        && (!category.length || mealIngredientFoods(meal).some((food) => category.includes(food.category))))
       .sort((left, right) => right.id - left.id);
     const bookmarkedFoods = foods
-      .filter((food) => state.bookmarkedFoods.has(food.id))
+      .filter((food) => state.bookmarkedFoods.has(food.id)
+        && (!category.length || category.includes(food.category)))
       .sort((left, right) => right.id - left.id);
 
     dom.bookmarkedMealCount.textContent = `${bookmarkedMeals.length} ${bookmarkedMeals.length === 1 ? "Lesezeichen" : "Lesezeichen"}`;
     dom.bookmarkedFoodCount.textContent = `${bookmarkedFoods.length} ${bookmarkedFoods.length === 1 ? "Lesezeichen" : "Lesezeichen"}`;
-    dom.clearAllBookmarks.disabled = !bookmarkedMeals.length && !bookmarkedFoods.length;
+    dom.clearAllBookmarks.disabled = !state.bookmarkedMeals.size && !state.bookmarkedFoods.size;
     dom.bookmarkedMealGrid.innerHTML = bookmarkedMeals.length
       ? bookmarkedMeals.map(renderMealCard).join("")
+       : category.length ? '<div class="empty-results">Keine passenden Mahlzeiten für die gewählten Kategorien.</div>'
       : '<div class="bookmark-empty"><span class="button-icon">' + icon("bookmark") + '</span><strong>Noch keine Mahlzeit gespeichert</strong><p>Setze bei einer Mahlzeit ein Lesezeichen, um sie hier wiederzufinden.</p></div>';
     dom.bookmarkedFoodGrid.innerHTML = bookmarkedFoods.length
       ? bookmarkedFoods.map(renderFoodCard).join("")
+       : category.length ? '<div class="empty-results">Keine passenden Lebensmittel für die gewählten Kategorien.</div>'
       : '<div class="bookmark-empty"><span class="button-icon">' + icon("bookmark") + '</span><strong>Noch kein Lebensmittel gespeichert</strong><p>Setze bei einem Lebensmittel ein Lesezeichen, um es hier wiederzufinden.</p></div>';
   }
 
@@ -2280,7 +2294,7 @@
         if (!target) return false;
         const searchable = `${recipe.title} ${recipe.url} ${recipe.notes} ${target.name} ${target.detail}`.toLocaleLowerCase("de");
         return (!term || searchable.includes(term))
-          && (!state.recipeCategory || recipeTargetCategories(recipe).has(state.recipeCategory))
+          && (!state.recipeCategory.length || Array.from(recipeTargetCategories(recipe)).some((category) => state.recipeCategory.includes(category)))
           && (!state.recipeItemKey || `${recipe.itemType}:${recipe.itemId}` === state.recipeItemKey);
       })
       .sort((left, right) => {
@@ -2298,20 +2312,23 @@
     dom.recipeFoodCount.textContent = `${foodRecipes.length} ${foodRecipes.length === 1 ? "Rezept" : "Rezepte"}`;
     dom.recipeMealGrid.innerHTML = mealRecipes.length
       ? mealRecipes.map(({ recipe, target }) => renderRecipeOverviewCard(recipe, target, numbers.get(recipe.id))).join("")
-      : recipeOverviewEmpty("meal", Boolean(term || state.recipeCategory || state.recipeItemKey));
+      : recipeOverviewEmpty("meal", Boolean(term || state.recipeCategory.length || state.recipeItemKey));
     dom.recipeFoodGrid.innerHTML = foodRecipes.length
       ? foodRecipes.map(({ recipe, target }) => renderRecipeOverviewCard(recipe, target, numbers.get(recipe.id))).join("")
-      : recipeOverviewEmpty("food", Boolean(term || state.recipeCategory || state.recipeItemKey));
+      : recipeOverviewEmpty("food", Boolean(term || state.recipeCategory.length || state.recipeItemKey));
   }
 
   function renderShares() {
+    const category = selectedFilterValues(dom.shareCategoryFilter);
     state.selectedSharedMeals = new Set([...state.selectedSharedMeals].filter((id) => state.sharedMeals.has(id)));
     state.selectedSharedFoods = new Set([...state.selectedSharedFoods].filter((id) => state.sharedFoods.has(id)));
     const sharedMeals = meals
-      .filter((meal) => state.sharedMeals.has(meal.id))
+      .filter((meal) => state.sharedMeals.has(meal.id)
+        && (!category.length || mealIngredientFoods(meal).some((food) => category.includes(food.category))))
       .sort((left, right) => right.id - left.id);
     const sharedFoods = foods
-      .filter((food) => state.sharedFoods.has(food.id))
+      .filter((food) => state.sharedFoods.has(food.id)
+        && (!category.length || category.includes(food.category)))
       .sort((left, right) => right.id - left.id);
 
     dom.sharedMealCount.textContent = `${sharedMeals.length} ${sharedMeals.length === 1 ? "Mahlzeit" : "Mahlzeiten"}`;
@@ -2322,6 +2339,7 @@
         isShareSelected: state.selectedSharedMeals.has(meal.id),
         isShareTarget: meal.id === state.sharedTargetMealId,
       })).join("")
+       : category.length ? '<div class="empty-results">Keine passenden Mahlzeiten für die gewählten Kategorien.</div>'
       : '<div class="bookmark-empty share-empty"><span class="button-icon">' + icon("share") + '</span><strong>Noch keine Mahlzeit geteilt</strong><p>Klicke bei einer Mahlzeit auf ' + inlineActionIcon("share", "Zum Teilen") + '. Der direkte Link wird kopiert und die Mahlzeit erscheint hier.</p></div>';
     dom.sharedFoodGrid.innerHTML = sharedFoods.length
       ? sharedFoods.map((food) => renderFoodCard(food, {
@@ -2329,6 +2347,7 @@
         isShareSelected: state.selectedSharedFoods.has(food.id),
         isShareTarget: food.id === state.sharedTargetFoodId,
       })).join("")
+       : category.length ? '<div class="empty-results">Keine passenden Lebensmittel für die gewählten Kategorien.</div>'
       : '<div class="bookmark-empty share-empty"><span class="button-icon">' + icon("share") + '</span><strong>Noch kein Lebensmittel geteilt</strong><p>Klicke bei einem Lebensmittel auf ' + inlineActionIcon("share", "Zum Teilen") + '. Der direkte Link wird kopiert und das Lebensmittel erscheint hier.</p></div>';
     renderSharedSelections();
   }
@@ -2908,7 +2927,7 @@
       renderMeals();
     });
     dom.mealCategoryFilter.addEventListener("change", () => {
-      state.mealCategory = dom.mealCategoryFilter.value;
+      state.mealCategory = selectedFilterValues(dom.mealCategoryFilter);
       renderMeals();
     });
     dom.resetMealFilters.addEventListener("click", resetMealFilters);
@@ -2916,8 +2935,10 @@
       state.recipeSearch = dom.recipeSearchInput.value;
       renderRecipeOverview();
     });
+    dom.bookmarkCategoryFilter.addEventListener("change", renderBookmarks);
+    dom.shareCategoryFilter.addEventListener("change", renderShares);
     dom.recipeCategoryFilter.addEventListener("change", () => {
-      state.recipeCategory = dom.recipeCategoryFilter.value;
+      state.recipeCategory = selectedFilterValues(dom.recipeCategoryFilter);
       renderRecipeOverview();
     });
     dom.recipeItemFilter.addEventListener("change", () => {
@@ -2947,7 +2968,7 @@
     }));
     [[dom.categoryFilter, "category"], [dom.scoreFilter, "score"], [dom.priorityFilter, "priority"]].forEach(([element, key]) => {
       element.addEventListener("change", () => {
-        state[key] = element.value;
+        state[key] = selectedFilterValues(element);
         state.limit = window.innerWidth < 680 ? 18 : 28;
         renderFoods();
       });
@@ -2961,7 +2982,7 @@
       renderFoods();
     });
     document.querySelector("#showTopRated").addEventListener("click", () => {
-      state.score = "5";
+      state.score = ["5"];
       dom.scoreFilter.value = "5";
       renderFoods();
       document.querySelector("#catalogTitle").scrollIntoView({ behavior: "smooth", block: "start" });

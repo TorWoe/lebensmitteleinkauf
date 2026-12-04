@@ -134,13 +134,13 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
                 <div class="filter-row">
                   <label>
                     <span>Kategorie</span>
-                    <select id="categoryFilter">
+                    <select id="categoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
                       <option value="">Alle Kategorien</option>
                     </select>
                   </label>
                   <label>
                     <span>Sättigung</span>
-                    <select id="scoreFilter">
+                    <select id="scoreFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
                       <option value="">Sättigungsgrad</option>
                       <option value="5">Score 5 · sehr hoch</option>
                       <option value="4">Score 4 · hoch</option>
@@ -151,7 +151,7 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
                   </label>
                   <label>
                     <span>Priorität</span>
-                    <select id="priorityFilter">
+                    <select id="priorityFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
                       <option value="">Empfehlenswert</option>
                       <option value="sehr hoch">Sehr hoch</option>
                       <option value="hoch">Hoch</option>
@@ -216,7 +216,7 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
               </label>
               <label class="meal-category-control" for="mealCategoryFilter">
                 <span class="sr-only">Kategorie für Mahlzeiten</span>
-                <select id="mealCategoryFilter">
+                <select id="mealCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
                   <option value="">Alle Kategorien</option>
                 </select>
               </label>
@@ -243,7 +243,7 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
             <div class="recipe-filter-row">
               <label>
                 <span class="sr-only">Kategorie für eigene Rezepte</span>
-                <select id="recipeCategoryFilter">
+                <select id="recipeCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
                   <option value="">Alle Kategorien</option>
                 </select>
               </label>
@@ -291,6 +291,15 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
               <p>Alle Lesezeichen auf einen Blick. Mit OneDrive-Anmeldung werden sie geräteübergreifend synchronisiert.</p>
             </div>
             <button class="danger-button bookmarks-clear-all" id="clearAllBookmarks" type="button">Alle Lesezeichen löschen</button>
+          </div>
+
+          <div class="recipe-filter-row">
+            <label>
+              <span class="sr-only">Kategorie für Lesezeichen</span>
+              <select id="bookmarkCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
+                <option value="">Alle Kategorien</option>
+              </select>
+            </label>
           </div>
 
           <section class="bookmark-section" aria-labelledby="bookmarkedMealsTitle">
@@ -361,6 +370,15 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
             <h1>Gute Auswahl.<br /><span>Einfach weitergeben.</span></h1>
             <p>Hier erscheinen Mahlzeiten und Lebensmittel, deren Teilen-Link du erstellt oder geöffnet hast. Der Link führt direkt zum passenden Eintrag.</p>
           </div>
+          <div class="recipe-filter-row">
+            <label>
+              <span class="sr-only">Kategorie für Teilen</span>
+              <select id="shareCategoryFilter" multiple size="4" title="Mehrfachauswahl mit Strg oder ⌘">
+                <option value="">Alle Kategorien</option>
+              </select>
+            </label>
+          </div>
+
           <section class="bookmark-section" aria-labelledby="sharedMealsTitle">
             <div class="bookmark-section-heading">
               <div>
