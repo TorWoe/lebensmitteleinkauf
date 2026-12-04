@@ -9,7 +9,7 @@
       content="Antientzündliche Lebensmittel entdecken, filtern und als Einkaufsliste speichern."
     />
     <title>Lebensmitteleinkauf</title>
-    <link rel="stylesheet" href="style.css?v=filter-actions-20261204-2" />
+    <link rel="stylesheet" href="style.css?v=recipe-multiselect-20261204-3" />
   </head>
   <body>
     <div class="app-shell">
@@ -247,12 +247,11 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
                 </div>
                 <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
               </details>
-              <label>
-                <span class="sr-only">Mahlzeit oder Lebensmittel für eigene Rezepte</span>
-                <select id="recipeItemFilter">
-                  <option value="">Alle Mahlzeiten und Lebensmittel</option>
-                </select>
-              </label>
+              <details class="choice-filter" id="recipeItemFilter">
+                <summary>Alle Mahlzeiten und Lebensmittel<small></small></summary>
+                <div class="choice-options"></div>
+                <div class="choice-actions"><button type="button" data-clear>Auswahl aufheben</button><button type="button" data-close>Fertig</button></div>
+              </details>
               <button class="reset-button recipe-reset-button" id="resetRecipeFilters" type="button">Zurücksetzen</button>
             </div>
           </div>
@@ -667,6 +666,6 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
       document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
     </script>
     <script src="vendor/msal-browser.min.js?v=2.38.3"></script>
-    <script src="app.js?v=filter-actions-20261204-2"></script>
+    <script src="app.js?v=recipe-multiselect-20261204-3"></script>
   </body>
 </html>

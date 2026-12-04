@@ -2620,7 +2620,12 @@ dialog::backdrop { background: rgba(6, 31, 20, 0.52); backdrop-filter: blur(4px)
 }
 .choice-actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 6px; padding: 6px 10px; }
 .choice-actions button { min-height: 44px; padding: 0 12px; color: var(--forest-700); }
+.recipe-filter-row { grid-template-columns: repeat(2, minmax(0, var(--category-filter-width, 220px))) auto; justify-content: start; }
+.choice-filter summary { overflow-wrap: anywhere; }
+.choice-options label { overflow-wrap: anywhere; min-width: 0; }
+.choice-group-label { padding: 10px 10px 4px; font-size: 13px; font-weight: 750; }
 @media (max-width: 580px) {
+  .recipe-filter-row { grid-template-columns: minmax(0, 1fr); justify-content: stretch; }
   .filter-row { grid-template-columns: 1fr; }
   .choice-options { grid-template-columns: 1fr; }
 }

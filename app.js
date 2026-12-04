@@ -2,7 +2,7 @@
   "use strict";
 
   const { foods, meals, sources, foodNames = [] } = window.APP_DATA;
-  const appVersion = "filter-actions-20261204-2";
+  const appVersion = "recipe-multiselect-20261204-3";
   const appVersionFile = "app-version.json";
   const appRefreshParam = "appRefresh";
   const appRefreshSessionKey = "lebensmitteleinkauf:app-refresh-version:v1";
@@ -154,7 +154,7 @@
     mealCategory: [],
     recipeSearch: "",
     recipeCategory: [],
-    recipeItemKey: "",
+    recipeItemKey: [],
     category: [],
     score: [],
     priority: [],
@@ -1441,13 +1441,13 @@
     const filters = document.querySelectorAll(".choice-filter");
     filters.forEach((filter) => {
       const options = filter.querySelector(".choice-options");
-      if (!options.children.length) options.innerHTML = rows;
+      if (!options.children.length && filter !== dom.recipeItemFilter) options.innerHTML = rows;
       updateFilterCount(filter);
       filter.addEventListener("change", () => updateFilterCount(filter));
       filter.querySelector("[data-clear]").addEventListener("click", () => {
         setFilterValues(filter);
         filter.dispatchEvent(new Event("change"));
-        filter.querySelector("input").focus();
+        filter.querySelector("input")?.focus();
       });
       const close = () => {
         filter.open = false;
@@ -1465,6 +1465,18 @@
     });
   }
 
+  function syncCategoryFilterWidth() {
+    const view = document.querySelector('#foodsView');
+    const previousStyle = view.style.cssText;
+    if (!view.classList.contains('is-active')) {
+      view.style.cssText += ';display:block;position:fixed;visibility:hidden;pointer-events:none;width:' + document.querySelector('main').clientWidth + 'px';
+    }
+    const row = dom.categoryFilter.parentElement;
+    const width = parseFloat(getComputedStyle(row).gridTemplateColumns);
+    view.style.cssText = previousStyle;
+    if (width > 0) document.documentElement.style.setProperty('--category-filter-width', width + 'px');
+  }
+
   function populateRecipeItemFilter() {
     const currentValue = state.recipeItemKey;
     const recipes = cleanRecipes(state.recipes);
@@ -1476,19 +1488,13 @@
       .map((foodId) => foodById.get(foodId))
       .filter(Boolean)
       .sort((left, right) => left.name.localeCompare(right.name, "de", { sensitivity: "base" }));
-    dom.recipeItemFilter.innerHTML = '<option value="">Alle Mahlzeiten und Lebensmittel</option>'
-      + (mealsWithRecipes.length ? `<optgroup label="Mahlzeiten">${mealsWithRecipes.map((meal) => `<option value="meal:${meal.id}">${escapeHtml(meal.situation)}</option>`).join("")}</optgroup>` : "")
-      + (foodsWithRecipes.length ? `<optgroup label="Lebensmittel">${foodsWithRecipes.map((food) => `<option value="food:${food.id}">${escapeHtml(food.name)}</option>`).join("")}</optgroup>` : "");
-    const validValues = new Set([
-      ...mealsWithRecipes.map((meal) => `meal:${meal.id}`),
-      ...foodsWithRecipes.map((food) => `food:${food.id}`),
-    ]);
-    if (currentValue && validValues.has(currentValue)) {
-      dom.recipeItemFilter.value = currentValue;
-    } else {
-      state.recipeItemKey = "";
-      dom.recipeItemFilter.value = "";
-    }
+    const rows = (items, type, label, name) => items.length
+      ? '<div class="choice-group-label">' + label + '</div>' + items.map(item => '<label><input type="checkbox" value="' + type + ':' + item.id + '"> ' + escapeHtml(name(item)) + '</label>').join('') : '';
+    dom.recipeItemFilter.querySelector('.choice-options').innerHTML = rows(mealsWithRecipes, 'meal', 'Mahlzeiten', item => item.situation)
+      + rows(foodsWithRecipes, 'food', 'Lebensmittel', item => item.name);
+    const validValues = new Set([...mealsWithRecipes.map(item => 'meal:' + item.id), ...foodsWithRecipes.map(item => 'food:' + item.id)]);
+    state.recipeItemKey = currentValue.filter(value => validValues.has(value));
+    setFilterValues(dom.recipeItemFilter, state.recipeItemKey);
   }
 
   function filteredFoods() {
@@ -1634,11 +1640,11 @@
   function resetRecipeFilters() {
     state.recipeSearch = "";
     state.recipeCategory = [];
-    state.recipeItemKey = "";
+    state.recipeItemKey = [];
 
     dom.recipeSearchInput.value = "";
     setFilterValues(dom.recipeCategoryFilter);
-    dom.recipeItemFilter.selectedIndex = 0;
+    setFilterValues(dom.recipeItemFilter);
 
     renderRecipeOverview();
   }
@@ -2327,7 +2333,7 @@
         const searchable = `${recipe.title} ${recipe.url} ${recipe.notes} ${target.name} ${target.detail}`.toLocaleLowerCase("de");
         return (!term || searchable.includes(term))
           && (!state.recipeCategory.length || Array.from(recipeTargetCategories(recipe)).some((category) => state.recipeCategory.includes(category)))
-          && (!state.recipeItemKey || `${recipe.itemType}:${recipe.itemId}` === state.recipeItemKey);
+          && (!state.recipeItemKey.length || state.recipeItemKey.includes(`${recipe.itemType}:${recipe.itemId}`));
       })
       .sort((left, right) => {
         const itemOrder = right.recipe.itemId - left.recipe.itemId;
@@ -2344,10 +2350,10 @@
     dom.recipeFoodCount.textContent = `${foodRecipes.length} ${foodRecipes.length === 1 ? "Rezept" : "Rezepte"}`;
     dom.recipeMealGrid.innerHTML = mealRecipes.length
       ? mealRecipes.map(({ recipe, target }) => renderRecipeOverviewCard(recipe, target, numbers.get(recipe.id))).join("")
-      : recipeOverviewEmpty("meal", Boolean(term || state.recipeCategory.length || state.recipeItemKey));
+      : recipeOverviewEmpty("meal", Boolean(term || state.recipeCategory.length || state.recipeItemKey.length));
     dom.recipeFoodGrid.innerHTML = foodRecipes.length
       ? foodRecipes.map(({ recipe, target }) => renderRecipeOverviewCard(recipe, target, numbers.get(recipe.id))).join("")
-      : recipeOverviewEmpty("food", Boolean(term || state.recipeCategory.length || state.recipeItemKey));
+      : recipeOverviewEmpty("food", Boolean(term || state.recipeCategory.length || state.recipeItemKey.length));
   }
 
   function renderShares() {
@@ -2974,7 +2980,7 @@
       renderRecipeOverview();
     });
     dom.recipeItemFilter.addEventListener("change", () => {
-      state.recipeItemKey = dom.recipeItemFilter.value;
+      state.recipeItemKey = selectedFilterValues(dom.recipeItemFilter);
       renderRecipeOverview();
     });
     dom.resetRecipeFilters.addEventListener("click", resetRecipeFilters);
@@ -3225,6 +3231,8 @@
     syncShoppingPanelPlacement();
     document.querySelectorAll("[data-icon]").forEach((slot) => { slot.innerHTML = icon(slot.dataset.icon); });
     populateFilters();
+    syncCategoryFilterWidth();
+    window.addEventListener("resize", syncCategoryFilterWidth);
     renderFoods();
     renderShoppingList();
     renderSyncStatus();
