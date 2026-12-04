@@ -2603,6 +2603,11 @@ dialog::backdrop { background: rgba(6, 31, 20, 0.52); backdrop-filter: blur(4px)
   grid-template-columns: minmax(0, 1fr);
   padding: 0 8px;
 }
+#recipeItemFilter .choice-options {
+  max-height: min(20rem, 42vh);
+  max-height: min(20rem, 42dvh);
+  overflow-y: auto;
+}
 .choice-options label {
   display: flex;
   align-items: center;
