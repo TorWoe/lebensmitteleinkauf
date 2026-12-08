@@ -9,7 +9,7 @@
       content="Antientzündliche Lebensmittel entdecken, filtern und als Einkaufsliste speichern."
     />
     <title>Lebensmitteleinkauf</title>
-    <link rel="stylesheet" href="style.css?v=filter-scroll-20261204-5" />
+    <link rel="stylesheet" href="style.css?v=mahlzeiten-filter-20261208-2" />
   </head>
   <body>
     <div class="app-shell">
@@ -222,6 +222,11 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
               </details>
               <button class="reset-button meal-reset-button" id="resetMealFilters" type="button">Zurücksetzen</button>
             </div>
+            <fieldset id="mealExclusions" class="meal-exclusions" hidden>
+              <legend>Zusätzlich ausschließen</legend>
+              <label><input type="checkbox" value="Fisch &amp; Meeresfrüchte" /> Ohne Fisch &amp; Meeresfrüchte</label>
+              <label><input type="checkbox" value="Fleisch &amp; Eier" /> Ohne Fleisch &amp; Eier</label>
+            </fieldset>
             <div class="meal-result-count" id="mealResultCount" aria-live="polite" hidden></div>
           </div>
           <div class="meal-grid" id="mealGrid" aria-live="polite"></div>
@@ -666,6 +671,6 @@ Nur bei zu langer Anmeldedauer auf Anmeldung erneuern klicken.</span>
       document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
     </script>
     <script src="vendor/msal-browser.min.js?v=2.38.3"></script>
-    <script src="app.js?v=filter-scroll-20261204-5"></script>
+    <script src="app.js?v=mahlzeiten-filter-20261208-2"></script>
   </body>
 </html>

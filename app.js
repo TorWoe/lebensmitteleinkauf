@@ -2,7 +2,9 @@
   "use strict";
 
   const { foods, meals, sources, foodNames = [] } = window.APP_DATA;
-  const appVersion = "filter-scroll-20261204-5";
+  const vegetableCategory = "Gemüse, Pilze, Hülsenfrüchte & Nüsse";
+  const mainMealCategories = ["Fisch & Meeresfrüchte", "Fleisch & Eier", vegetableCategory];
+  const appVersion = "mahlzeiten-filter-20261208-2";
   const appVersionFile = "app-version.json";
   const appRefreshParam = "appRefresh";
   const appRefreshSessionKey = "lebensmitteleinkauf:app-refresh-version:v1";
@@ -214,6 +216,7 @@
     mealSearchInput: document.querySelector("#mealSearchInput"),
     mealTypeFilter: document.querySelector("#mealTypeFilter"),
     mealCategoryFilter: document.querySelector("#mealCategoryFilter"),
+    mealExclusions: document.querySelector("#mealExclusions"),
     resetMealFilters: document.querySelector("#resetMealFilters"),
     categoryFilter: document.querySelector("#categoryFilter"),
     scoreFilter: document.querySelector("#scoreFilter"),
@@ -323,6 +326,7 @@
       .toLocaleLowerCase("de")
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
+      .replace(/ß/g, "ss")
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
   }
@@ -1437,7 +1441,11 @@
   function populateFilters() {
     const categories = [...new Set(foods.map((food) => food.category))]
       .sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" }));
-    const rows = categories.map((category) => `<label><input type="checkbox" value="${escapeHtml(category)}"> ${escapeHtml(category)}</label>`).join("");
+    const categoryRows = (items) => items.map((category) => `<label><input type="checkbox" value="${escapeHtml(category)}"> ${escapeHtml(category)}</label>`).join("");
+    const rows = categoryRows(categories);
+    dom.mealCategoryFilter.querySelector(".choice-options").innerHTML =
+      '<div class="choice-group-label">Hauptkategorien</div>' + categoryRows(mainMealCategories)
+      + '<div class="choice-group-label">Ergänzende Kategorien</div>' + categoryRows(categories.filter((category) => !mainMealCategories.includes(category)));
     const filters = document.querySelectorAll(".choice-filter");
     filters.forEach((filter) => {
       const options = filter.querySelector(".choice-options");
@@ -2206,6 +2214,12 @@
   }
 
   function renderMeals() {
+    const vegetablesOnly = state.mealCategory.length === 1 && state.mealCategory[0] === vegetableCategory;
+    dom.mealExclusions.hidden = !vegetablesOnly;
+    if (!vegetablesOnly) {
+      dom.mealExclusions.querySelectorAll("input:checked").forEach((input) => { input.checked = false; });
+    }
+    const excludedCategories = selectedFilterValues(dom.mealExclusions);
     const term = state.mealSearch.trim().toLocaleLowerCase("de");
     const visibleMeals = meals
       .filter((meal) => {
@@ -2214,7 +2228,8 @@
         const ingredientFoods = mealIngredientFoods(meal);
         return (!term || searchable.includes(term))
           && (!state.mealType || mealType === state.mealType)
-          && (!state.mealCategory.length || ingredientFoods.some((food) => state.mealCategory.includes(food.category)));
+          && (!state.mealCategory.length || ingredientFoods.some((food) => state.mealCategory.includes(food.category)))
+          && !ingredientFoods.some((food) => excludedCategories.includes(food.category));
       })
       .reverse();
 
@@ -2969,6 +2984,7 @@
       renderMeals();
     });
     dom.resetMealFilters.addEventListener("click", resetMealFilters);
+    dom.mealExclusions.addEventListener("change", renderMeals);
     dom.recipeSearchInput.addEventListener("input", () => {
       state.recipeSearch = dom.recipeSearchInput.value;
       renderRecipeOverview();

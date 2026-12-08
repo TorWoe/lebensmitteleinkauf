@@ -2627,6 +2627,15 @@ dialog::backdrop { background: rgba(6, 31, 20, 0.52); backdrop-filter: blur(4px)
 .choice-filter summary { overflow-wrap: anywhere; }
 .choice-options label { overflow-wrap: anywhere; min-width: 0; }
 .choice-group-label { padding: 10px 10px 4px; font-size: 13px; font-weight: 750; }
+.meal-exclusions {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.meal-exclusions legend { font-weight: 650; font-size: 14px; }
+.meal-exclusions label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-right: 14px; cursor: pointer; }
+.meal-exclusions input { width: 20px; height: 20px; margin: 0; accent-color: var(--forest-700); }
 @media (max-width: 580px) {
   .recipe-filter-row { grid-template-columns: minmax(0, 1fr); justify-content: stretch; }
   .filter-row { grid-template-columns: 1fr; }

@@ -153,6 +153,25 @@ window.APP_DATA = {
       "sources": "https://www.health.harvard.edu/healthy-aging-and-longevity/foods-that-fight-inflammation; https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids; https://lpi.oregonstate.edu/mic/food-beverages/fruit-vegetables"
     },
     {
+      "id": 296,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Blütengemüse",
+      "sort": 4,
+      "satiety": "mittel",
+      "score": 3,
+      "name": "Artischockenböden",
+      "selected": false,
+      "compounds": "Ballaststoffe und pflanzliches Eiweiß.",
+      "benefit": "Ergänzen eine Mahlzeit um ballaststoffreiches Gemüse und eignen sich als essbare Schale für Füllungen.",
+      "carbs": "niedrig",
+      "use": "Gefüllt, in Gemüsepfannen oder in Salaten verwenden.",
+      "caution": "Die Nährwerte gelten für naturbelassene Tiefkühlware. Bei Konserven den Salzgehalt beachten.",
+      "priority": "hoch",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 30 kcal; Fett: ca. 0,5 g; davon gesättigte Fettsäuren: ca. 0,2 g; Kohlenhydrate: ca. 1,9 g; davon Zucker: ca. 1,9 g; Eiweiß / Protein: ca. 2 g; Salz: ca. 0,04 g; Ballaststoffe: ca. 4,9 g",
+      "portion": "120 g",
+      "sources": "https://ardo.com/de-be/produkte/gemuese/artischockenboeden"
+    },
+    {
       "id": 274,
       "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
       "subcategory": "Fruchtgemüse",
@@ -2205,6 +2224,25 @@ window.APP_DATA = {
       "sources": "https://www.health.harvard.edu/diet-and-nutrition/quick-start-guide-to-an-antiinflammation-diet; https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/mediterranean-diet/art-20047801"
     },
     {
+      "id": 298,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Kichererbsen, Erbsen, Lupinen",
+      "sort": 4,
+      "satiety": "hoch",
+      "score": 4,
+      "name": "Kichererbsenmehl",
+      "selected": false,
+      "compounds": "Pflanzliches Eiweiß, Ballaststoffe, Folat, Kalium und Eisen.",
+      "benefit": "Bringt Eiweiß und Ballaststoffe in Fladen und herzhafte Teige.",
+      "carbs": "mittel bis hoch",
+      "use": "Für Fladen, Pfannkuchen und zum Binden von Gemüsepuffern verwenden.",
+      "caution": "Mehl und Teig vor dem Verzehr durcherhitzen. Die Nährwerte gelten für das trockene Mehl.",
+      "priority": "hoch",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 361 kcal; Fett: ca. 6,2 g; davon gesättigte Fettsäuren: ca. 0,9 g; Kohlenhydrate: ca. 48 g; davon Zucker: ca. 2,7 g; Eiweiß / Protein: ca. 22 g; Salz: ca. 0,03 g; Ballaststoffe: ca. 13 g",
+      "portion": "50 g",
+      "sources": "https://www.dm.de/p/d/1590092/dmbio-kichererbsenmehl"
+    },
+    {
       "id": 57,
       "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
       "subcategory": "Bohnen",
@@ -2317,6 +2355,25 @@ window.APP_DATA = {
       "nutrition": "Je 100 g getrocknetem Knoblauchpulver; Werte produktabhängig: Energie / Kalorien: ca. 331 kcal; Fett: ca. 0,7 g; davon gesättigte Fettsäuren: ca. 0,2 g; Kohlenhydrate: ca. 72,7 g; davon Zucker: ca. 2,4 g; Eiweiß / Protein: ca. 16,6 g; Salz: ca. 0,15 g; Ballaststoffe: ca. 9,0 g",
       "portion": "2 g",
       "sources": "https://fdc.nal.usda.gov/food-details/171325/nutrients; https://www.rewe.de/shop/p/rewe-bio-knoblauch-gemahlen-65g/9459528; https://www.nccih.nih.gov/health/garlic"
+    },
+    {
+      "id": 294,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Wurzel-, Knollen- & Stängelgemüse",
+      "sort": 4,
+      "satiety": "mittel",
+      "score": 3,
+      "name": "Knollensellerie",
+      "selected": false,
+      "compounds": "Ballaststoffe, Kalium und aromatische Pflanzenstoffe.",
+      "benefit": "Gibt Suppen und Stampf ein würziges Aroma und liefert Ballaststoffe.",
+      "carbs": "niedrig",
+      "use": "Für Stampf, Wurzelgemüse, Suppen oder fein geraspelte Salate verwenden.",
+      "caution": "Bei Sellerieallergie meiden. Die Nährwerte beziehen sich auf die rohe Knolle.",
+      "priority": "hoch",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 30 kcal; Fett: ca. 0,33 g; davon gesättigte Fettsäuren: ca. 0,07 g; Kohlenhydrate: ca. 2,77 g; davon Zucker: ca. 2,11 g; Eiweiß / Protein: ca. 1,55 g; Salz: ca. 0,19 g; Ballaststoffe: ca. 4,2 g",
+      "portion": "150 g",
+      "sources": "https://blsdb.prod.se.ble.de/food?foodId=37931&token=9BU8-28N6-PK0W-WOTV-12LB-QO02-OAOU-4N61"
     },
     {
       "id": 90,
@@ -2811,6 +2868,25 @@ window.APP_DATA = {
       "nutrition": "Energie / Kalorien: ca. 86 kcal; Fett: ca. 1,2 g; davon gesättigte Fettsäuren: ca. 0,2 g; Kohlenhydrate: ca. 19,0 g; davon Zucker: ca. 6,3 g; Eiweiß / Protein: ca. 3,2 g; Salz: ca. 0,0 g; Ballaststoffe: ca. 2,7 g",
       "portion": "150 g",
       "sources": "https://www.health.harvard.edu/healthy-aging-and-longevity/foods-that-fight-inflammation; https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids; https://lpi.oregonstate.edu/mic/food-beverages/fruit-vegetables"
+    },
+    {
+      "id": 293,
+      "category": "Getreide & Samen",
+      "subcategory": "Vollkorngetreide",
+      "sort": 3,
+      "satiety": "mittel bis hoch",
+      "score": 3,
+      "name": "Maistortillas aus Vollkornmais",
+      "selected": false,
+      "compounds": "Maisstärke und Ballaststoffe aus dem ganzen Maiskorn.",
+      "benefit": "Liefert eine Vollkornbasis für Mahlzeiten mit Gemüse und Hülsenfrüchten.",
+      "carbs": "mittel bis hoch",
+      "use": "Als Grundlage für Tacos und Enchiladas verwenden.",
+      "caution": "Beim Einkauf auf Vollkornmais in der Zutatenliste achten. Salz- und Fettgehalt unterscheiden sich je nach Produkt.",
+      "priority": "mittel",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 260 kcal; Fett: ca. 3 g; davon gesättigte Fettsäuren: ca. 0 g; Kohlenhydrate: ca. 48 g; davon Zucker: ca. 0 g; Eiweiß / Protein: ca. 6 g; Salz: ca. 0,18 g; Ballaststoffe: ca. 6 g",
+      "portion": "50 g",
+      "sources": "https://missionfoodservice.com/wp-content/uploads/tds_sheets/10612.pdf"
     },
     {
       "id": 104,
@@ -3573,6 +3649,25 @@ window.APP_DATA = {
       "sources": "https://www.health.harvard.edu/diet-and-nutrition/quick-start-guide-to-an-antiinflammation-diet; https://health.clevelandclinic.org/anti-inflammatory-diet"
     },
     {
+      "id": 297,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Gewürze",
+      "sort": 2,
+      "satiety": "niedrig",
+      "score": 1,
+      "name": "Paprikapulver geräuchert",
+      "selected": false,
+      "compounds": "Carotinoide aus Paprika und Aromastoffe aus dem Räuchern.",
+      "benefit": "Verleiht Pilz- und Gemüsegerichten ein rauchiges Aroma.",
+      "carbs": "sehr niedrig",
+      "use": "Zum Würzen von Gulasch, Bohnen, Saucen oder Ofengemüse verwenden.",
+      "caution": "Die Schärfe variiert je nach Sorte. Nährwerte beziehen sich auf das reine Gewürz.",
+      "priority": "mittel",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 358 kcal; Fett: ca. 13 g; davon gesättigte Fettsäuren: ca. 2,1 g; Kohlenhydrate: ca. 34,9 g; davon Zucker: ca. 33,2 g; Eiweiß / Protein: ca. 14,8 g; Salz: ca. 0,08 g; Ballaststoffe: ca. 20,9 g",
+      "portion": "3 g",
+      "sources": "https://edeka-foodservice.de/eigenmarken/produkte/4742698000/fuchs-paprika-geraeuchert-850g"
+    },
+    {
       "id": 200,
       "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
       "subcategory": "Nüsse",
@@ -4046,6 +4141,25 @@ window.APP_DATA = {
       "nutrition": "Energie / Kalorien: ca. 220 kcal; Fett: ca. 2,0 g; davon gesättigte Fettsäuren: ca. 0,4 g; Kohlenhydrate: ca. 70,0 g; davon Zucker: ca. 2,0 g; Eiweiß / Protein: ca. 10,0 g; Salz: ca. 0,1 g; Ballaststoffe: ca. 70,0 g",
       "portion": "nach Produktangabe",
       "sources": "https://www.health.harvard.edu/diet-and-nutrition/quick-start-guide-to-an-antiinflammation-diet; https://health.clevelandclinic.org/anti-inflammatory-diet"
+    },
+    {
+      "id": 295,
+      "category": "Getreide & Samen",
+      "subcategory": "Reisprodukte",
+      "sort": 3,
+      "satiety": "niedrig",
+      "score": 1,
+      "name": "Reispapier",
+      "selected": false,
+      "compounds": "Vorwiegend Stärke aus Reis oder Tapioka, je nach Produkt.",
+      "benefit": "Dünne Hülle für Rollen mit Gemüse, Kräutern oder eiweißreicher Füllung.",
+      "carbs": "hoch",
+      "use": "Für Sommerrollen und gefüllte Reispapierrollen verwenden.",
+      "caution": "Zusammensetzung und Salzgehalt variieren. Die Nährwerte beziehen sich auf trockene Blätter.",
+      "priority": "niedrig",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 346 kcal; Fett: ca. 0,2 g; davon gesättigte Fettsäuren: ca. 0 g; Kohlenhydrate: ca. 85,8 g; davon Zucker: ca. 2 g; Eiweiß / Protein: ca. 0,1 g; Salz: ca. 0,42 g; Ballaststoffe: ca. 0,2 g",
+      "portion": "20 g",
+      "sources": "https://www.rewe.de/shop/p/rewe-beste-wahl-reispapier-22cm-100g/7529560"
     },
     {
       "id": 95,
@@ -4882,6 +4996,25 @@ window.APP_DATA = {
       "nutrition": "Energie / Kalorien: ca. 14 kcal; Fett: ca. 0,2 g; davon gesättigte Fettsäuren: ca. 0,0 g; Kohlenhydrate: ca. 3,0 g; davon Zucker: ca. 1,3 g; Eiweiß / Protein: ca. 0,7 g; Salz: ca. 0,2 g; Ballaststoffe: ca. 1,6 g",
       "portion": "150 g",
       "sources": "https://fdc.nal.usda.gov/; https://food.ec.europa.eu/document/download/e7ebc668-fa20-4b48-b0e5-c5992614986d_en?filename=campaign-26_factsheet_allergens.pdf; https://www.health.harvard.edu/diet-and-nutrition/quick-start-guide-to-an-antiinflammation-diet"
+    },
+    {
+      "id": 299,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Kreuzblütler-Gemüse",
+      "sort": 1,
+      "satiety": "mittel",
+      "score": 3,
+      "name": "Steckrübe",
+      "selected": false,
+      "compounds": "Ballaststoffe und Vitamin C.",
+      "benefit": "Gibt Eintöpfen und Gemüsefüllungen Volumen und trägt zur Ballaststoffzufuhr bei.",
+      "carbs": "niedrig",
+      "use": "Für Eintöpfe, Stampf, Ofengemüse oder Gemüsefüllungen verwenden.",
+      "caution": "Die Nährwerte beziehen sich auf die rohe Steckrübe.",
+      "priority": "hoch",
+      "nutrition": "Richtwerte je 100 g. Energie / Kalorien: ca. 22 kcal; Fett: ca. 0,16 g; davon gesättigte Fettsäuren: ca. 0,02 g; Kohlenhydrate: ca. 2,3 g; davon Zucker: ca. 1,39 g; Eiweiß / Protein: ca. 1,25 g; Salz: ca. 0,03 g; Ballaststoffe: ca. 2,9 g",
+      "portion": "150 g",
+      "sources": "https://blsdb.prod.se.ble.de/food?foodId=37930&token=DG6E-J1J9-JHI8-Q1G6-2I5D-6F5C-62FV-3O37"
     },
     {
       "id": 108,
@@ -8375,6 +8508,1297 @@ window.APP_DATA = {
       "satiety": "mittel",
       "variants": "Salz optional nur bei Bedarf; Rapsöl alternativ zu Olivenöl extra vergine.",
       "reason": "Kreuzblütler-Gemüse + farbiges Gemüse + Pilze + Ballaststoffe + ungesättigte Fettsäuren. Koriandergrün, Knoblauch, Chili und Limette ergänzen den Salat. Miso dient als salzhaltige Würzzutat; Shiitake nur gegart verzehren."
+    },
+    {
+      "id": 168,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Schellfisch",
+        "Naturreis",
+        "Grüne Erbsen",
+        "Hühnerei",
+        "Kurkuma",
+        "Petersilie",
+        "Rapsöl"
+      ],
+      "situation": "Schellfisch-Kedgeree mit Erbsen und Ei",
+      "satiety": "hoch",
+      "variants": "Dill statt Petersilie.",
+      "reason": "Schellfisch und Ei liefern Eiweiß. Erbsen und Naturreis ergänzen das Gericht um Ballaststoffe."
+    },
+    {
+      "id": 169,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Scholle",
+        "Spinat",
+        "Dill",
+        "Zitrone",
+        "Gerste"
+      ],
+      "situation": "Schollenröllchen mit Spinat und Dill",
+      "satiety": "hoch",
+      "variants": "Mangold statt Spinat.",
+      "reason": "Scholle liefert Eiweiß. Gerste und Spinat ergänzen die Mahlzeit um Getreide und Blattgemüse."
+    },
+    {
+      "id": 170,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Sardinen",
+        "Pumpernickel",
+        "Quark",
+        "Rettich",
+        "Zitrone"
+      ],
+      "situation": "Sardinencreme auf Pumpernickel mit Rettich",
+      "satiety": "hoch",
+      "variants": "Radieschen statt Rettich.",
+      "reason": "Sardinen liefern Omega-3-Fettsäuren. Pumpernickel steuert Ballaststoffe bei."
+    },
+    {
+      "id": 171,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Seelachs",
+        "Haferflocken",
+        "Hühnerei",
+        "Kohlrabi",
+        "Apfel mit Schale",
+        "Dill",
+        "Rapsöl"
+      ],
+      "situation": "Fischfrikadellen mit Kohlrabi-Apfel-Salat",
+      "satiety": "hoch",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Seelachs und Ei liefern Eiweiß. Kohlrabi, Apfel und Haferflocken tragen zur Ballaststoffzufuhr bei."
+    },
+    {
+      "id": 172,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Muscheln",
+        "Fenchelknolle",
+        "Tomaten",
+        "Knoblauch",
+        "Petersilie",
+        "Vollkornbrot"
+      ],
+      "situation": "Muscheln im Fenchel-Tomaten-Sud",
+      "satiety": "mittel",
+      "variants": "Basilikum statt Petersilie.",
+      "reason": "Muscheln liefern Eiweiß. Fenchel, Tomaten und Vollkornbrot ergänzen die Mahlzeit."
+    },
+    {
+      "id": 173,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Garnelen",
+        "Maistortillas aus Vollkornmais",
+        "Rotkohl",
+        "Limette",
+        "Koriandergrün",
+        "Rapsöl"
+      ],
+      "situation": "Garnelen auf knusprigen Maistortillas mit Rotkohl",
+      "satiety": "hoch",
+      "variants": "Weißkohl statt Rotkohl.",
+      "reason": "Garnelen liefern Eiweiß. Rotkohl und Vollkornmais bringen Ballaststoffe auf den Teller."
+    },
+    {
+      "id": 174,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Makrele",
+        "Kartoffeln",
+        "Lauch",
+        "Meerrettich",
+        "Naturjoghurt"
+      ],
+      "situation": "Makrelen-Kartoffel-Auflauf mit Meerrettich",
+      "satiety": "hoch",
+      "variants": "Pastinake statt Kartoffeln.",
+      "reason": "Makrele liefert Omega-3-Fettsäuren. Kartoffeln sättigen und Lauch ergänzt die Gemüseportion."
+    },
+    {
+      "id": 175,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Tintenfisch",
+        "Bulgur",
+        "Petersilie",
+        "Tomaten",
+        "Knoblauch",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Gefüllter Tintenfisch mit Kräuter-Bulgur",
+      "satiety": "hoch",
+      "variants": "Hirse statt Bulgur.",
+      "reason": "Tintenfisch liefert Eiweiß. Bulgur, Tomaten und Petersilie machen die Füllung abwechslungsreich."
+    },
+    {
+      "id": 176,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Lachs",
+        "Naturreis",
+        "Nori",
+        "Gurke",
+        "Sesam"
+      ],
+      "situation": "Lachs-Reisdreiecke mit Nori und Gurke",
+      "satiety": "hoch",
+      "variants": "Radieschen statt Gurke.",
+      "reason": "Lachs liefert Omega-3-Fettsäuren. Naturreis und Sesam ergänzen die Mahlzeit."
+    },
+    {
+      "id": 177,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Forelle",
+        "Mandeln",
+        "Dijon-Senf",
+        "Endivie",
+        "Zitrone",
+        "Rapsöl"
+      ],
+      "situation": "Forelle in Mandelkruste mit Endivie",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Mandeln.",
+      "reason": "Forelle liefert Eiweiß, Mandeln bringen ungesättigte Fettsäuren mit. Endivie ergänzt das Gericht um Blattgemüse."
+    },
+    {
+      "id": 178,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kabeljau",
+        "Safran",
+        "Knoblauch",
+        "Kichererbsen",
+        "Tomaten",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Kabeljau in Safran-Knoblauch-Sauce mit Kichererbsen",
+      "satiety": "hoch",
+      "variants": "Weiße Bohnen statt Kichererbsen.",
+      "reason": "Kabeljau und Kichererbsen kombinieren tierisches und pflanzliches Eiweiß. Die Kichererbsen liefern zusätzlich Ballaststoffe."
+    },
+    {
+      "id": 179,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Thunfisch",
+        "Weiße Bohnen",
+        "Kartoffeln",
+        "Frühlingszwiebel",
+        "Zitrone"
+      ],
+      "situation": "Thunfisch-Bohnen-Füllung in Ofenkartoffeln",
+      "satiety": "hoch",
+      "variants": "Schnittlauch statt Frühlingszwiebel.",
+      "reason": "Thunfisch und weiße Bohnen sorgen für Eiweiß. Die Bohnen ergänzen die Kartoffel um Ballaststoffe."
+    },
+    {
+      "id": 180,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Hering",
+        "Rote Bete",
+        "Apfel mit Schale",
+        "Dill",
+        "Naturjoghurt"
+      ],
+      "situation": "Hering auf Rote-Bete-Carpaccio mit Apfel",
+      "satiety": "mittel",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Hering liefert Omega-3-Fettsäuren. Rote Bete und Apfel ergänzen ihn um Gemüse und Obst."
+    },
+    {
+      "id": 181,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Jakobsmuscheln",
+        "Grüne Erbsen",
+        "Minze",
+        "Zitrone",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Jakobsmuscheln auf Erbsen-Minze-Püree",
+      "satiety": "mittel",
+      "variants": "Basilikum statt Minze.",
+      "reason": "Jakobsmuscheln und Erbsen liefern Eiweiß. Die Erbsen tragen zusätzlich zur Ballaststoffzufuhr bei."
+    },
+    {
+      "id": 182,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Saibling",
+        "Zucchini",
+        "Quark",
+        "Schnittlauch",
+        "Rapsöl"
+      ],
+      "situation": "Saiblingsspieße mit Zucchini und Kräuterquark",
+      "satiety": "hoch",
+      "variants": "Gelbe Zucchini statt Zucchini.",
+      "reason": "Saibling und Quark liefern Eiweiß. Zucchini ergänzt das Gericht um Gemüse."
+    },
+    {
+      "id": 183,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Garnelen",
+        "Feta",
+        "Paprika rot",
+        "Tomaten",
+        "Oregano",
+        "Knoblauch"
+      ],
+      "situation": "Garnelen-Saganaki mit Feta und Paprika",
+      "satiety": "hoch",
+      "variants": "Ziegenkäse statt Feta.",
+      "reason": "Garnelen und Feta liefern Eiweiß. Paprika und Tomaten bilden die Gemüsegrundlage."
+    },
+    {
+      "id": 184,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Rotbarsch",
+        "Wirsing",
+        "Hirse",
+        "Karotten",
+        "Dill"
+      ],
+      "situation": "Wirsingrouladen mit Rotbarsch und Hirse",
+      "satiety": "hoch",
+      "variants": "Mangold statt Wirsing.",
+      "reason": "Wirsing und Karotten ergänzen die Fischfüllung um Gemüse. Hirse sorgt für eine sättigende Getreidebeilage."
+    },
+    {
+      "id": 185,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Dorade",
+        "Petersilie",
+        "Walnüsse",
+        "Zitrone",
+        "Kartoffeln",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Dorade mit Petersilien-Walnuss-Sauce und Kartoffeln",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Walnüsse.",
+      "reason": "Dorade liefert Eiweiß. Walnüsse und Olivenöl tragen ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 186,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Krabben",
+        "Buchweizen",
+        "Hühnerei",
+        "Buttermilch",
+        "Dill",
+        "Gurke",
+        "Rapsöl"
+      ],
+      "situation": "Krabben auf herzhaften Buchweizenpfannkuchen",
+      "satiety": "hoch",
+      "variants": "Kresse statt Dill.",
+      "reason": "Buchweizen ergänzt die eiweißreichen Krabben. Gurke und Dill bringen Frische in die Füllung."
+    },
+    {
+      "id": 187,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Wolfsbarsch",
+        "Rotweinessig",
+        "Oliven",
+        "Karotten",
+        "Rote Zwiebel",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Wolfsbarsch in warmer Oliven-Essig-Marinade",
+      "satiety": "hoch",
+      "variants": "Schalotte statt roter Zwiebel.",
+      "reason": "Wolfsbarsch liefert Eiweiß. Karotten und Zwiebeln ergänzen das Gericht um Gemüse, Olivenöl um ungesättigte Fettsäuren."
+    },
+    {
+      "id": 188,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Heilbutt",
+        "Haferflocken",
+        "Hühnerei",
+        "Kreuzkümmel",
+        "Tomaten",
+        "Koriandergrün"
+      ],
+      "situation": "Fischbällchen in Tomatensauce mit Kreuzkümmel",
+      "satiety": "hoch",
+      "variants": "Petersilie statt Koriandergrün.",
+      "reason": "Heilbutt und Ei liefern Eiweiß. Haferflocken und Tomaten ergänzen die Fischbällchen."
+    },
+    {
+      "id": 189,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Lachs",
+        "Lauch",
+        "Haferflocken",
+        "Hühnerei",
+        "Quark",
+        "Rapsöl"
+      ],
+      "situation": "Lachs-Lauch-Törtchen mit Haferboden",
+      "satiety": "hoch",
+      "variants": "Spinat statt Lauch.",
+      "reason": "Lachs liefert Omega-3-Fettsäuren. Hafer und Lauch tragen zur Ballaststoffzufuhr bei."
+    },
+    {
+      "id": 190,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hühnerei",
+        "Paprika rot",
+        "Tomaten",
+        "Weiße Bohnen",
+        "Kreuzkümmel",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Shakshuka mit Paprika und weißen Bohnen",
+      "satiety": "hoch",
+      "variants": "Kichererbsen statt weißer Bohnen.",
+      "reason": "Eier und weiße Bohnen liefern Eiweiß. Die Bohnen ergänzen Paprika und Tomaten um Ballaststoffe."
+    },
+    {
+      "id": 191,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hühnerei",
+        "Shiitake",
+        "Grüne Erbsen",
+        "Frühlingszwiebel",
+        "Ingwer"
+      ],
+      "situation": "Japanischer Eierflan mit Shiitake und Erbsen",
+      "satiety": "mittel",
+      "variants": "Champignons statt Shiitake.",
+      "reason": "Ei und Erbsen liefern Eiweiß. Shiitake und Frühlingszwiebeln erweitern die Gemüseauswahl."
+    },
+    {
+      "id": 192,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hühnerei",
+        "Kartoffeln",
+        "Lauch",
+        "Rapsöl"
+      ],
+      "situation": "Kartoffel-Tortilla mit Lauch",
+      "satiety": "hoch",
+      "variants": "Spinat statt Lauch.",
+      "reason": "Eier liefern Eiweiß, Kartoffeln sorgen für Sättigung. Lauch ergänzt die Tortilla um Gemüse."
+    },
+    {
+      "id": 193,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hähnchenschenkel ohne Haut",
+        "Aprikosen",
+        "Kichererbsen",
+        "Karotten",
+        "Zimt",
+        "Kreuzkümmel"
+      ],
+      "situation": "Hähnchen mit Aprikosen und Kichererbsen aus dem Schmortopf",
+      "satiety": "hoch",
+      "variants": "Pflaumen statt Aprikosen.",
+      "reason": "Hähnchen und Kichererbsen liefern Eiweiß. Karotten und Aprikosen ergänzen den Schmortopf um Gemüse und Obst."
+    },
+    {
+      "id": 194,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Putenbrust",
+        "Haferflocken",
+        "Kreuzkümmel",
+        "Minze",
+        "Naturjoghurt",
+        "Gurke",
+        "Rapsöl"
+      ],
+      "situation": "Putenköfte mit Minzjoghurt und Gurke",
+      "satiety": "hoch",
+      "variants": "Dill statt Minze.",
+      "reason": "Pute und Joghurt liefern Eiweiß. Haferflocken und Gurke ergänzen die Mahlzeit."
+    },
+    {
+      "id": 195,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hähnchenbrust",
+        "Erdnüsse",
+        "Limette",
+        "Ingwer",
+        "Chinakohl",
+        "Rapsöl"
+      ],
+      "situation": "Hähnchen-Saté mit Erdnusssauce und Chinakohl",
+      "satiety": "hoch",
+      "variants": "Rotkohl statt Chinakohl.",
+      "reason": "Hähnchen liefert Eiweiß, Erdnüsse tragen ungesättigte Fettsäuren bei. Chinakohl ergänzt die Spieße um Gemüse."
+    },
+    {
+      "id": 196,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hühnerei",
+        "Griechischer Joghurt",
+        "Knoblauch",
+        "Paprikapulver",
+        "Olivenöl extra vergine",
+        "Vollkornbrot"
+      ],
+      "situation": "Pochiertes Ei auf Knoblauchjoghurt mit Paprikaöl",
+      "satiety": "hoch",
+      "variants": "Pumpernickel statt Vollkornbrot.",
+      "reason": "Ei und Joghurt liefern Eiweiß. Das Vollkornbrot ergänzt die Mahlzeit um Ballaststoffe."
+    },
+    {
+      "id": 197,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hähnchenbrust",
+        "Spargel",
+        "Grüne Erbsen",
+        "Naturreis",
+        "Haferkleie",
+        "Zitrone"
+      ],
+      "situation": "Hühnerfrikassee mit Spargel und Naturreis",
+      "satiety": "hoch",
+      "variants": "Gerste statt Naturreis.",
+      "reason": "Hähnchen und Erbsen liefern Eiweiß. Naturreis und Spargel ergänzen die Mahlzeit."
+    },
+    {
+      "id": 198,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Putenbrust",
+        "Spinat",
+        "Walnüsse",
+        "Dijon-Senf",
+        "Karotten"
+      ],
+      "situation": "Putenroulade mit Spinat und Walnüssen",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Walnüsse.",
+      "reason": "Pute liefert Eiweiß. Spinat und Walnüsse ergänzen die Füllung um Blattgemüse und ungesättigte Fettsäuren."
+    },
+    {
+      "id": 199,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hirsch",
+        "Sauerkirschen",
+        "Knollensellerie",
+        "Kartoffeln",
+        "Thymian",
+        "Rapsöl"
+      ],
+      "situation": "Hirschragout mit Sauerkirschen und Selleriestampf",
+      "satiety": "hoch",
+      "variants": "Pastinake statt Knollensellerie.",
+      "reason": "Hirsch liefert Eiweiß. Knollensellerie und Sauerkirschen ergänzen das Ragout um Gemüse und Obst."
+    },
+    {
+      "id": 200,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kaninchen",
+        "Dijon-Senf",
+        "Estragon",
+        "Lauch",
+        "Gerste",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Kaninchen mit Senf, Estragon und Lauch",
+      "satiety": "hoch",
+      "variants": "Thymian statt Estragon.",
+      "reason": "Kaninchen liefert Eiweiß. Gerste und Lauch tragen zur Ballaststoffzufuhr bei."
+    },
+    {
+      "id": 201,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Rinderfilet",
+        "Birne mit Schale",
+        "Romanasalat",
+        "Sesam",
+        "Ingwer",
+        "Rapsöl"
+      ],
+      "situation": "Rindfleischstreifen im Salatblatt mit Birne und Sesam",
+      "satiety": "hoch",
+      "variants": "Apfel mit Schale statt Birne mit Schale.",
+      "reason": "Rinderfilet liefert Eiweiß. Birne und Salat ergänzen das Fleisch, Sesam steuert ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 202,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hähnchenbrust",
+        "Naturreis",
+        "Paprika rot",
+        "Grüne Bohnen",
+        "Safran",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Hähnchen-Reistopf mit knusprigem Boden",
+      "satiety": "hoch",
+      "variants": "Grüne Erbsen statt grüner Bohnen.",
+      "reason": "Naturreis und grüne Bohnen liefern Ballaststoffe. Hähnchen und Paprika ergänzen den Reistopf."
+    },
+    {
+      "id": 203,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Hühnerei",
+        "Grüne Erbsen",
+        "Naturjoghurt",
+        "Brunnenkresse",
+        "Zitrone"
+      ],
+      "situation": "Gefüllte Eier mit Erbsencreme auf Brunnenkresse",
+      "satiety": "hoch",
+      "variants": "Feldsalat statt Brunnenkresse.",
+      "reason": "Eier, Erbsen und Joghurt liefern Eiweiß. Brunnenkresse ergänzt die Füllung um Blattgemüse."
+    },
+    {
+      "id": 204,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Suppenhuhn",
+        "Gerste",
+        "Hühnerei",
+        "Zitrone",
+        "Karotten",
+        "Dill"
+      ],
+      "situation": "Hähnchen-Gerstensuppe mit Ei und Zitrone",
+      "satiety": "hoch",
+      "variants": "Petersilie statt Dill.",
+      "reason": "Huhn und Ei liefern Eiweiß. Gerste und Karotten ergänzen die Suppe um Ballaststoffe."
+    },
+    {
+      "id": 205,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Putenoberkeule",
+        "Pintobohnen",
+        "Tomaten",
+        "Kakao ungesüßt",
+        "Chili",
+        "Kreuzkümmel"
+      ],
+      "situation": "Putenchili mit Kakao und Pintobohnen",
+      "satiety": "hoch",
+      "variants": "Schwarze Bohnen statt Pintobohnen.",
+      "reason": "Pintobohnen ergänzen die Pute um pflanzliches Eiweiß und Ballaststoffe. Tomaten bilden die Grundlage des Chilis."
+    },
+    {
+      "id": 206,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Hähnchenbrust",
+        "Reispapier",
+        "Gurke",
+        "Karotten",
+        "Minze",
+        "Limette"
+      ],
+      "situation": "Hähnchen-Gurken-Rollen in Reispapier",
+      "satiety": "hoch",
+      "variants": "Koriandergrün statt Minze.",
+      "reason": "Hähnchen liefert Eiweiß. Gurke, Karotten und Minze geben den Rollen eine gemüsereiche Füllung."
+    },
+    {
+      "id": 207,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hühnerei",
+        "Artischockenböden",
+        "Spinat",
+        "Parmesan",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Ofeneier in Artischockenböden mit Spinat",
+      "satiety": "mittel",
+      "variants": "Mangold statt Spinat.",
+      "reason": "Eier liefern Eiweiß. Artischocken und Spinat sorgen für zwei unterschiedliche Gemüsekomponenten."
+    },
+    {
+      "id": 208,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rinderfilet",
+        "Vollkornbrot",
+        "Meerrettich",
+        "Quark",
+        "Rote Bete",
+        "Kresse"
+      ],
+      "situation": "Rinderfilet auf Vollkornbrot mit Meerrettich und Roter Bete",
+      "satiety": "hoch",
+      "variants": "Pumpernickel statt Vollkornbrot.",
+      "reason": "Rinderfilet und Quark liefern Eiweiß. Vollkornbrot und Rote Bete ergänzen das Gericht um Ballaststoffe."
+    },
+    {
+      "id": 209,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Putenbrust",
+        "Champignons",
+        "Haferflocken",
+        "Hühnerei",
+        "Majoran",
+        "Tomaten"
+      ],
+      "situation": "Putenhackbraten mit Pilzen und Haferflocken",
+      "satiety": "hoch",
+      "variants": "Austernpilze statt Champignons.",
+      "reason": "Pute und Ei liefern Eiweiß. Haferflocken, Pilze und Tomaten ergänzen den Braten."
+    },
+    {
+      "id": 210,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hähnchenschenkel ohne Haut",
+        "Walnüsse",
+        "Granatapfel",
+        "Gelbe Zwiebel",
+        "Naturreis"
+      ],
+      "situation": "Hähnchen mit Walnuss-Granatapfel-Sauce",
+      "satiety": "hoch",
+      "variants": "Bulgur statt Naturreis.",
+      "reason": "Walnüsse tragen ungesättigte Fettsäuren bei. Naturreis ergänzt das eiweißreiche Geflügel."
+    },
+    {
+      "id": 211,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Hühnerei",
+        "Karotten",
+        "Schnittlauch",
+        "Frischkäse natur",
+        "Rucola"
+      ],
+      "situation": "Gebackene Eierrolle mit Karotten und Schnittlauch",
+      "satiety": "hoch",
+      "variants": "Kresse statt Rucola.",
+      "reason": "Eier und Frischkäse liefern Eiweiß. Karotten und Rucola ergänzen die Eierrolle um Gemüse."
+    },
+    {
+      "id": 212,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Berglinsen",
+        "Walnüsse",
+        "Haferflocken",
+        "Champignons",
+        "Gelbe Zwiebel",
+        "Thymian",
+        "Rapsöl"
+      ],
+      "situation": "Linsen-Walnuss-Braten mit Pilzsauce",
+      "satiety": "hoch",
+      "variants": "Kräuterseitlinge statt Champignons.",
+      "reason": "Linsen und Haferflocken liefern Ballaststoffe. Walnüsse ergänzen den Braten um ungesättigte Fettsäuren."
+    },
+    {
+      "id": 213,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Aubergine",
+        "Weiße Bohnen",
+        "Tomaten",
+        "Basilikum",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Auberginenröllchen mit weißen Bohnen und Basilikum",
+      "satiety": "hoch",
+      "variants": "Zucchini statt Aubergine.",
+      "reason": "Weiße Bohnen bringen pflanzliches Eiweiß und Ballaststoffe in die Füllung aus Gemüse und Kräutern."
+    },
+    {
+      "id": 214,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Schälerbsen",
+        "Rote Zwiebel",
+        "Pumpernickel",
+        "Rotweinessig",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Erbsenpüree mit geschmorten Zwiebeln auf Roggenbrot",
+      "satiety": "hoch",
+      "variants": "Schalotte statt roter Zwiebel.",
+      "reason": "Schälerbsen liefern pflanzliches Eiweiß. Pumpernickel und Erbsen tragen zur Ballaststoffzufuhr bei."
+    },
+    {
+      "id": 215,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kohlrabi",
+        "Braune Linsen",
+        "Quark",
+        "Tomaten",
+        "Oregano",
+        "Parmesan",
+        "Petersilie"
+      ],
+      "situation": "Kohlrabilasagne mit Linsen und Kräuterquark",
+      "satiety": "hoch",
+      "variants": "Berglinsen statt brauner Linsen.",
+      "reason": "Linsen und Quark liefern Eiweiß. Kohlrabi und Tomaten bilden die Gemüsegrundlage."
+    },
+    {
+      "id": 216,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Austernpilze",
+        "Paprikapulver geräuchert",
+        "Gelbe Zwiebel",
+        "Tomatenmark",
+        "Gerste",
+        "Rapsöl"
+      ],
+      "situation": "Pilzgulasch mit geräuchertem Paprika und Gerste",
+      "satiety": "hoch",
+      "variants": "Kräuterseitlinge statt Austernpilzen.",
+      "reason": "Austernpilze und Zwiebeln ergänzen die ballaststoffreiche Gerste. Rapsöl liefert ungesättigte Fettsäuren."
+    },
+    {
+      "id": 217,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Gelbe Zwiebel",
+        "Bulgur",
+        "Pistazien",
+        "Petersilie",
+        "Tomaten"
+      ],
+      "situation": "Gefüllte Zwiebeln mit Bulgur und Pistazien",
+      "satiety": "hoch",
+      "variants": "Walnüsse statt Pistazien.",
+      "reason": "Bulgur und Pistazien machen die Gemüsefüllung sättigend. Pistazien tragen ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 218,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kichererbsenmehl",
+        "Rosmarin",
+        "Radicchio",
+        "Zitrone",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Kichererbsenfladen mit Rosmarin und Radicchio",
+      "satiety": "hoch",
+      "variants": "Rucola statt Radicchio.",
+      "reason": "Kichererbsenmehl liefert pflanzliches Eiweiß und Ballaststoffe. Radicchio ergänzt den Fladen um Blattgemüse."
+    },
+    {
+      "id": 219,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Pastinake",
+        "Kartoffeln",
+        "Apfel mit Schale",
+        "Meerrettich",
+        "Quark",
+        "Rapsöl"
+      ],
+      "situation": "Pastinakenrösti mit Apfel-Meerrettich-Quark",
+      "satiety": "hoch",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Pastinake und Apfel liefern Ballaststoffe. Quark ergänzt die Rösti um Eiweiß."
+    },
+    {
+      "id": 220,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Blumenkohl",
+        "Mandeln",
+        "Knoblauch",
+        "Dunkle Trauben",
+        "Rotweinessig",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Blumenkohl mit Mandel-Knoblauch-Sauce und Trauben",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Mandeln.",
+      "reason": "Blumenkohl bildet die Gemüsegrundlage. Mandeln und Olivenöl liefern ungesättigte Fettsäuren."
+    },
+    {
+      "id": 221,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Schwarze Bohnen",
+        "Kürbis",
+        "Maistortillas aus Vollkornmais",
+        "Tomaten",
+        "Kreuzkümmel",
+        "Chili"
+      ],
+      "situation": "Schwarze-Bohnen-Enchiladas mit Kürbis",
+      "satiety": "hoch",
+      "variants": "Süßkartoffeln statt Kürbis.",
+      "reason": "Schwarze Bohnen liefern pflanzliches Eiweiß und Ballaststoffe. Kürbis und Tomaten ergänzen die Füllung."
+    },
+    {
+      "id": 222,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kürbis",
+        "Kartoffeln",
+        "Dinkelvollkorn",
+        "Salbei",
+        "Walnüsse",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Kürbis-Gnocchi mit Salbei und Walnüssen",
+      "satiety": "hoch",
+      "variants": "Thymian statt Salbei.",
+      "reason": "Kürbis und Vollkorndinkel ergänzen die Kartoffeln. Walnüsse steuern ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 223,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Grüne Linsen",
+        "Aubergine",
+        "Tomaten",
+        "Griechischer Joghurt",
+        "Hühnerei",
+        "Zimt"
+      ],
+      "situation": "Linsen-Moussaka mit Auberginen und Joghurtkruste",
+      "satiety": "hoch",
+      "variants": "Berglinsen statt grüner Linsen.",
+      "reason": "Linsen liefern pflanzliches Eiweiß und Ballaststoffe. Auberginen und Tomaten bilden die Gemüseschichten."
+    },
+    {
+      "id": 224,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kichererbsen",
+        "Petersilie",
+        "Knoblauch",
+        "Kreuzkümmel",
+        "Tahini",
+        "Zitrone",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Ofen-Falafel mit Petersilie und Sesamsauce",
+      "satiety": "hoch",
+      "variants": "Koriandergrün statt Petersilie.",
+      "reason": "Kichererbsen liefern pflanzliches Eiweiß und Ballaststoffe. Die Sesampaste ergänzt ungesättigte Fettsäuren."
+    },
+    {
+      "id": 225,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Rote Bete",
+        "Gerste",
+        "Naturjoghurt",
+        "Dill",
+        "Schalotte",
+        "Rapsöl"
+      ],
+      "situation": "Rote-Bete-Graupen mit Dilljoghurt",
+      "satiety": "hoch",
+      "variants": "Schnittlauch statt Dill.",
+      "reason": "Gerste liefert Ballaststoffe, Joghurt ergänzt Eiweiß. Rote Bete bildet die Gemüsekomponente."
+    },
+    {
+      "id": 226,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Tofu",
+        "Kurkuma",
+        "Tomaten",
+        "Schnittlauch",
+        "Vollkornbrot",
+        "Rapsöl"
+      ],
+      "situation": "Tofu-Rührei mit Tomaten und Schnittlauch",
+      "satiety": "hoch",
+      "variants": "Kresse statt Schnittlauch.",
+      "reason": "Tofu liefert pflanzliches Eiweiß. Vollkornbrot trägt Ballaststoffe bei, Tomaten ergänzen das Gemüseangebot."
+    },
+    {
+      "id": 227,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Süßkartoffeln",
+        "Erdnüsse",
+        "Spinat",
+        "Ingwer",
+        "Tomaten",
+        "Chili"
+      ],
+      "situation": "Geröstete Süßkartoffel mit Erdnuss-Spinat-Sauce",
+      "satiety": "hoch",
+      "variants": "Mangold statt Spinat.",
+      "reason": "Süßkartoffeln und Spinat ergänzen sich als Gemüse. Erdnüsse liefern Eiweiß und ungesättigte Fettsäuren."
+    },
+    {
+      "id": 228,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Wirsing",
+        "Kräuterseitlinge",
+        "Walnüsse",
+        "Gerste",
+        "Thymian",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Wirsingpäckchen mit Pilz-Walnuss-Füllung",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Walnüssen.",
+      "reason": "Wirsing und Pilze ergänzen die ballaststoffreiche Gerste. Walnüsse tragen ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 229,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rote Linsen",
+        "Bulgur",
+        "Tomatenmark",
+        "Frühlingszwiebel",
+        "Petersilie",
+        "Romanasalat",
+        "Zitrone"
+      ],
+      "situation": "Linsen-Bulgur-Röllchen in Salatblättern",
+      "satiety": "hoch",
+      "variants": "Kopfsalat statt Romanasalat.",
+      "reason": "Rote Linsen und Bulgur liefern Ballaststoffe. Die Linsen steuern zusätzlich pflanzliches Eiweiß bei."
+    },
+    {
+      "id": 230,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Kidneybohnen",
+        "Mais",
+        "Haferflocken",
+        "Tomaten",
+        "Limette",
+        "Koriandergrün",
+        "Rapsöl"
+      ],
+      "situation": "Knusprige Bohnen-Mais-Puffer mit Tomatensalsa",
+      "satiety": "hoch",
+      "variants": "Schwarze Bohnen statt Kidneybohnen.",
+      "reason": "Kidneybohnen liefern pflanzliches Eiweiß. Mais und Haferflocken ergänzen die Puffer um Ballaststoffe."
+    },
+    {
+      "id": 231,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Lauch",
+        "Dijon-Senf",
+        "Rotweinessig",
+        "Haselnüsse",
+        "Weiße Bohnen",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Lauch mit Senfvinaigrette und gehackten Haselnüssen",
+      "satiety": "hoch",
+      "variants": "Walnüsse statt Haselnüssen.",
+      "reason": "Weiße Bohnen liefern pflanzliches Eiweiß und Ballaststoffe. Haselnüsse ergänzen den Lauch um ungesättigte Fettsäuren."
+    },
+    {
+      "id": 232,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Steckrübe",
+        "Berglinsen",
+        "Karotten",
+        "Kartoffeln",
+        "Majoran",
+        "Rapsöl"
+      ],
+      "situation": "Steckrüben-Pastete mit Linsen unter Kartoffelhaube",
+      "satiety": "hoch",
+      "variants": "Pastinake statt Steckrübe.",
+      "reason": "Linsen ergänzen Steckrübe, Karotten und Kartoffeln um pflanzliches Eiweiß und Ballaststoffe."
+    },
+    {
+      "id": 233,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Austernpilze",
+        "Weizenvollkorn",
+        "Weißkohl",
+        "Griechischer Joghurt",
+        "Knoblauch",
+        "Paprikapulver",
+        "Rapsöl"
+      ],
+      "situation": "Austernpilzstreifen im Vollkornfladen mit Kraut",
+      "satiety": "hoch",
+      "variants": "Rotkohl statt Weißkohl.",
+      "reason": "Vollkornweizen und Weißkohl liefern Ballaststoffe. Joghurt ergänzt die Pilzfüllung um Eiweiß."
+    },
+    {
+      "id": 234,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Gerste",
+        "Lauch",
+        "Hühnerei",
+        "Quark",
+        "Schnittlauch",
+        "Rapsöl"
+      ],
+      "situation": "Gerstenküchlein mit Lauch und Schnittlauchquark",
+      "satiety": "hoch",
+      "variants": "Dill statt Schnittlauch.",
+      "reason": "Gerste und Lauch liefern Ballaststoffe. Ei und Quark ergänzen die Küchlein um Eiweiß."
+    },
+    {
+      "id": 235,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hirse",
+        "Mohn",
+        "Pflaumen",
+        "Zimt",
+        "Mandeldrink"
+      ],
+      "situation": "Hirseschnitten mit Mohn und warmen Pflaumen",
+      "satiety": "hoch",
+      "variants": "Sauerkirschen statt Pflaumen.",
+      "reason": "Hirse bildet die Getreidegrundlage. Mohn trägt ungesättigte Fettsäuren bei, Pflaumen ergänzen die Mahlzeit um Obst."
+    },
+    {
+      "id": 236,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Buchweizen",
+        "Steinpilze",
+        "Gelbe Zwiebel",
+        "Petersilie",
+        "Rapsöl"
+      ],
+      "situation": "Buchweizengrütze mit Pilzen und gerösteten Zwiebeln",
+      "satiety": "hoch",
+      "variants": "Pfifferlinge statt Steinpilzen.",
+      "reason": "Buchweizen und Pilze liefern Ballaststoffe. Rapsöl ergänzt ungesättigte Fettsäuren."
+    },
+    {
+      "id": 237,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Quark",
+        "Hühnerei",
+        "Haferflocken",
+        "Sauerkirschen",
+        "Mandeln"
+      ],
+      "situation": "Quarknocken mit Sauerkirschen und Mandelbröseln",
+      "satiety": "hoch",
+      "variants": "Haselnüsse statt Mandeln.",
+      "reason": "Quark und Ei liefern Eiweiß. Haferflocken, Sauerkirschen und Mandeln ergänzen die Nocken."
+    },
+    {
+      "id": 238,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Hüttenkäse",
+        "Zucchini",
+        "Hühnerei",
+        "Haferkleie",
+        "Dill",
+        "Rapsöl"
+      ],
+      "situation": "Herzhafte Hüttenkäsetaler mit Zucchini und Dill",
+      "satiety": "hoch",
+      "variants": "Schnittlauch statt Dill.",
+      "reason": "Hüttenkäse und Ei liefern Eiweiß. Haferkleie und Zucchini ergänzen die Taler um Ballaststoffe."
+    },
+    {
+      "id": 239,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Buttermilch",
+        "Gurke",
+        "Dill",
+        "Knoblauch",
+        "Walnüsse",
+        "Vollkornbrot"
+      ],
+      "situation": "Kalte Gurken-Buttermilch-Suppe mit Walnüssen",
+      "satiety": "mittel",
+      "variants": "Minze statt Dill.",
+      "reason": "Buttermilch liefert Eiweiß. Walnüsse bringen ungesättigte Fettsäuren mit, Vollkornbrot liefert Ballaststoffe."
+    },
+    {
+      "id": 240,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Apfel mit Schale",
+        "Haferflocken",
+        "Haselnüsse",
+        "Zimt",
+        "Rapsöl"
+      ],
+      "situation": "Apfel-Hafer-Crumble mit Haselnüssen",
+      "satiety": "hoch",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Apfel und Haferflocken liefern Ballaststoffe. Haselnüsse ergänzen ungesättigte Fettsäuren."
+    },
+    {
+      "id": 241,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Wassermelone",
+        "Tomaten",
+        "Gurke",
+        "Basilikum",
+        "Rotweinessig",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Wassermelonen-Tomaten-Gazpacho mit Basilikum",
+      "satiety": "mittel",
+      "variants": "Minze statt Basilikum.",
+      "reason": "Wassermelone, Gurke und Tomaten sorgen für eine wasserreiche Kombination aus Obst und Gemüse. Olivenöl ergänzt ungesättigte Fettsäuren."
+    },
+    {
+      "id": 242,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Pfirsiche",
+        "Ziegenkäse",
+        "Pistazien",
+        "Thymian"
+      ],
+      "situation": "Gegrillter Pfirsich mit Ziegenkäse und Pistazien",
+      "satiety": "mittel",
+      "variants": "Aprikosen statt Pfirsichen.",
+      "reason": "Pfirsiche und Pistazien tragen Ballaststoffe bei. Ziegenkäse ergänzt die Mahlzeit um Eiweiß."
+    },
+    {
+      "id": 243,
+      "date": "2026-12-07",
+      "mealType": "warm",
+      "ingredients": [
+        "Leinöl",
+        "Kartoffeln",
+        "Quark",
+        "Schnittlauch",
+        "Radieschen"
+      ],
+      "situation": "Pellkartoffeln mit Leinöl-Kräuterquark und Radieschen",
+      "satiety": "hoch",
+      "variants": "Kresse statt Schnittlauch.",
+      "reason": "Leinöl liefert die pflanzliche Omega-3-Fettsäure Alpha-Linolensäure. Quark steuert Eiweiß bei."
+    },
+    {
+      "id": 244,
+      "date": "2026-12-07",
+      "mealType": "kalt",
+      "ingredients": [
+        "Kürbiskernöl",
+        "Kidneybohnen",
+        "Rote Zwiebel",
+        "Meerrettich",
+        "Rotweinessig",
+        "Kürbiskerne"
+      ],
+      "situation": "Steirischer Bohnensalat mit Kürbiskernöl und Meerrettich",
+      "satiety": "hoch",
+      "variants": "Weiße Bohnen statt Kidneybohnen.",
+      "reason": "Kidneybohnen liefern pflanzliches Eiweiß und Ballaststoffe. Kürbiskernöl und Kürbiskerne ergänzen ungesättigte Fettsäuren."
     }
   ],
   "sources": [
@@ -8515,6 +9939,48 @@ window.APP_DATA = {
       "name": "USDA – Bulgur, cooked (NDB 20013, SR28)",
       "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg20.pdf#page=36",
       "purpose": "Nährwerte je 100 g gekochtem Bulgur; USDA-Referenzdaten für Getreide und Teigwaren, PDF-Seiten 36–38"
+    },
+    {
+      "id": 24,
+      "name": "Mission Foods – Vollkorn-Maistortillas",
+      "url": "https://missionfoodservice.com/wp-content/uploads/tds_sheets/10612.pdf",
+      "purpose": "Nährwerte je 100 g für Maistortillas aus Vollkornmais (Referenzwerte)"
+    },
+    {
+      "id": 25,
+      "name": "Bundeslebensmittelschlüssel – Knollensellerie roh",
+      "url": "https://blsdb.prod.se.ble.de/food?foodId=37931&token=9BU8-28N6-PK0W-WOTV-12LB-QO02-OAOU-4N61",
+      "purpose": "Nährwerte je 100 g für Knollensellerie (Referenzwerte)"
+    },
+    {
+      "id": 26,
+      "name": "REWE – Reispapier",
+      "url": "https://www.rewe.de/shop/p/rewe-beste-wahl-reispapier-22cm-100g/7529560",
+      "purpose": "Nährwerte je 100 g für Reispapier (Referenzwerte)"
+    },
+    {
+      "id": 27,
+      "name": "Ardo – Artischockenböden",
+      "url": "https://ardo.com/de-be/produkte/gemuese/artischockenboeden",
+      "purpose": "Nährwerte je 100 g für Artischockenböden (Referenzwerte)"
+    },
+    {
+      "id": 28,
+      "name": "Fuchs / EDEKA Foodservice – Geräucherte Paprika",
+      "url": "https://edeka-foodservice.de/eigenmarken/produkte/4742698000/fuchs-paprika-geraeuchert-850g",
+      "purpose": "Nährwerte je 100 g für Paprikapulver geräuchert (Referenzwerte)"
+    },
+    {
+      "id": 29,
+      "name": "dmBio – Kichererbsenmehl",
+      "url": "https://www.dm.de/p/d/1590092/dmbio-kichererbsenmehl",
+      "purpose": "Nährwerte je 100 g für Kichererbsenmehl (Referenzwerte)"
+    },
+    {
+      "id": 30,
+      "name": "Bundeslebensmittelschlüssel – Steckrübe roh",
+      "url": "https://blsdb.prod.se.ble.de/food?foodId=37930&token=DG6E-J1J9-JHI8-Q1G6-2I5D-6F5C-62FV-3O37",
+      "purpose": "Nährwerte je 100 g für Steckrübe (Referenzwerte)"
     }
   ]
 };
