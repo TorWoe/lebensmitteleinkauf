@@ -3,8 +3,8 @@
 
   const { foods, meals, sources, foodNames = [] } = window.APP_DATA;
   const vegetableCategory = "Gemüse, Pilze, Hülsenfrüchte & Nüsse";
-  const mainMealCategories = ["Fisch & Meeresfrüchte", "Fleisch & Eier", vegetableCategory];
-  const appVersion = "mahlzeiten-filter-20261208-2";
+  const mainCategories = ["Fisch & Meeresfrüchte", "Fleisch & Eier", vegetableCategory];
+  const appVersion = "kategorien-20261209-1";
   const appVersionFile = "app-version.json";
   const appRefreshParam = "appRefresh";
   const appRefreshSessionKey = "lebensmitteleinkauf:app-refresh-version:v1";
@@ -1442,10 +1442,9 @@
     const categories = [...new Set(foods.map((food) => food.category))]
       .sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" }));
     const categoryRows = (items) => items.map((category) => `<label><input type="checkbox" value="${escapeHtml(category)}"> ${escapeHtml(category)}</label>`).join("");
-    const rows = categoryRows(categories);
-    dom.mealCategoryFilter.querySelector(".choice-options").innerHTML =
-      '<div class="choice-group-label">Hauptkategorien</div>' + categoryRows(mainMealCategories)
-      + '<div class="choice-group-label">Ergänzende Kategorien</div>' + categoryRows(categories.filter((category) => !mainMealCategories.includes(category)));
+    const rows =
+      '<div class="choice-group-label">Hauptkategorien</div>' + categoryRows(mainCategories)
+      + '<div class="choice-group-label">Ergänzende Kategorien</div>' + categoryRows(categories.filter((category) => !mainCategories.includes(category)));
     const filters = document.querySelectorAll(".choice-filter");
     filters.forEach((filter) => {
       const options = filter.querySelector(".choice-options");
