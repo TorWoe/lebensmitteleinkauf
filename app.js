@@ -4,7 +4,7 @@
   const { foods, meals, sources, foodNames = [] } = window.APP_DATA;
   const vegetableCategory = "Gemüse, Pilze, Hülsenfrüchte & Nüsse";
   const mainCategories = ["Fisch & Meeresfrüchte", "Fleisch & Eier", vegetableCategory];
-  const appVersion = "kategorien-20261209-1";
+  const appVersion = "mahlzeiten-20261209-2";
   const appVersionFile = "app-version.json";
   const appRefreshParam = "appRefresh";
   const appRefreshSessionKey = "lebensmitteleinkauf:app-refresh-version:v1";

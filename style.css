@@ -1194,6 +1194,7 @@ main {
 .action-icon-label { min-width: 0; font-size: 12px; font-weight: 800; line-height: 1.35; text-align: right; }
 .food-personal-actions .action-icon-button,
 .food-offers-actions .action-icon-button,
+.meal-card-footer .action-icon-button,
 .meal-share-row .action-icon-button,
 .meal-personal-actions .action-icon-button { flex: 0 1 auto; max-width: calc((100% - 14px) / 2); }
 .food-offers-actions,
@@ -2520,6 +2521,7 @@ dialog::backdrop { background: rgba(6, 31, 20, 0.52); backdrop-filter: blur(4px)
   .meal-grid { gap: 12px; }
   .meal-card { min-height: 0; padding: 22px; border-radius: 20px; }
   .meal-card h2 { font-size: 22px; }
+  .meal-card h2, .meal-card-footer .action-icon-label { overflow-wrap: anywhere; }
   .meal-details { grid-template-columns: 1fr; gap: 12px; }
   .food-card-tools { align-items: flex-end; flex-direction: column-reverse; }
   .bookmark-section { padding: 24px 0 42px; }

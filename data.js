@@ -4979,6 +4979,25 @@ window.APP_DATA = {
       "sources": "https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids; https://www.health.harvard.edu/diet-and-nutrition/quick-start-guide-to-an-antiinflammation-diet"
     },
     {
+      "id": 300,
+      "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
+      "subcategory": "Kreuzblütler-Gemüse",
+      "sort": 1,
+      "satiety": "hoch",
+      "score": 4,
+      "name": "Spitzkohl",
+      "selected": false,
+      "compounds": "Vitamin C, Ballaststoffe, Beta-Carotin und Senfölglykoside.",
+      "benefit": "Die zarten Blätter liefern rund 3 g Ballaststoffe je 100 g und sind reich an Vitamin C.",
+      "carbs": "niedrig",
+      "use": "Als Rohkost mit Dip, für gefüllte Blätter oder als gegrillte Spalten.",
+      "caution": "Bei empfindlicher Verdauung gegarte Varianten und kleinere Portionen wählen.",
+      "priority": "sehr hoch",
+      "nutrition": "Energie / Kalorien: ca. 31 kcal; Fett: ca. 0,18 g; davon gesättigte Fettsäuren: ca. 0,02 g; Kohlenhydrate: ca. 4,54 g; davon Zucker: ca. 4,4 g; Eiweiß / Protein: ca. 1,21 g; Salz: ca. 0,045 g; Ballaststoffe: ca. 3 g",
+      "portion": "150 g",
+      "sources": "https://blsdb.de/food?foodId=38538&token=F8OX-I4VR-88NR-3TEA-YCZ6-HD9L-0GVN-YF38; https://www.bzfe.de/presse/pressemeldungen-archiv/spitzengemuese-spitzkohl"
+    },
+    {
       "id": 273,
       "category": "Gemüse, Pilze, Hülsenfrüchte & Nüsse",
       "subcategory": "Wurzel-, Knollen- & Stängelgemüse",
@@ -9799,6 +9818,671 @@ window.APP_DATA = {
       "satiety": "hoch",
       "variants": "Weiße Bohnen statt Kidneybohnen.",
       "reason": "Kidneybohnen liefern pflanzliches Eiweiß und Ballaststoffe. Kürbiskernöl und Kürbiskerne ergänzen ungesättigte Fettsäuren."
+    },
+    {
+      "id": 245,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Karotten",
+        "Olivenöl extra vergine",
+        "Vollkornpaniermehl",
+        "Knoblauch",
+        "Paprikapulver",
+        "Oregano",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Karottenstifte mit mediterranem Bröseldip",
+      "satiety": "mittel",
+      "variants": "Thymian statt Oregano.",
+      "reason": "Olivenöl fördert die Aufnahme der fettlöslichen Carotinoide aus den Karotten."
+    },
+    {
+      "id": 246,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Karotten",
+        "Haferflocken",
+        "Hühnerei",
+        "Quark",
+        "Ingwer",
+        "Limette",
+        "Rapsöl"
+      ],
+      "situation": "Warme Karottenpuffer mit Ingwer-Limetten-Quark",
+      "satiety": "hoch",
+      "variants": "Zitrone statt Limette.",
+      "reason": "Hafer liefert lösliche Ballaststoffe, Quark und Ei machen die Puffer eiweißreich."
+    },
+    {
+      "id": 247,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Karotten",
+        "Mandeln",
+        "Orange",
+        "Zimt",
+        "Griechischer Joghurt"
+      ],
+      "situation": "Karottenbänder mit Mandel-Orangen-Dip und Zimt",
+      "satiety": "mittel",
+      "variants": "Haselnüsse statt Mandeln.",
+      "reason": "Mandeln liefern Vitamin E und ungesättigte Fettsäuren. Der Joghurt ergänzt Eiweiß."
+    },
+    {
+      "id": 248,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Knollensellerie",
+        "Walnüsse",
+        "Apfel mit Schale",
+        "Naturjoghurt",
+        "Meerrettich",
+        "Rapsöl"
+      ],
+      "situation": "Selleriespalten aus dem Ofen mit Walnuss-Apfel-Dip",
+      "satiety": "mittel",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Knollensellerie und Apfelschale liefern Ballaststoffe, Walnüsse die Omega-3-Fettsäure Alpha-Linolensäure."
+    },
+    {
+      "id": 249,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Knollensellerie",
+        "Vollkornpaniermehl",
+        "Hühnerei",
+        "Oliven",
+        "Petersilie",
+        "Zitrone",
+        "Olivenöl extra vergine",
+        "Weiße Bohnen"
+      ],
+      "situation": "Knollensellerie in Vollkornkruste mit würzigem Olivendip",
+      "satiety": "hoch",
+      "variants": "Basilikum statt Petersilie.",
+      "reason": "Weiße Bohnen steuern Eiweiß und Ballaststoffe bei. Die Vollkornkruste ergänzt Getreidefasern."
+    },
+    {
+      "id": 250,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Knollensellerie",
+        "Birne mit Schale",
+        "Ziegenkäse",
+        "Thymian",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Sellerie-Rohkost mit Birnen-Ziegenkäse-Creme",
+      "satiety": "mittel",
+      "variants": "Rosmarin statt Thymian.",
+      "reason": "Die Birne und der Knollensellerie bringen verschiedene Pflanzenfasern mit, der Käse liefert Calcium."
+    },
+    {
+      "id": 251,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Staudensellerie",
+        "Erdnüsse",
+        "Limette",
+        "Chili",
+        "Ingwer"
+      ],
+      "situation": "Staudensellerie mit Erdnuss-Chili-Dip",
+      "satiety": "mittel",
+      "variants": "Cashews statt Erdnüsse.",
+      "reason": "Erdnüsse ergänzen die wasserreichen Stangen um pflanzliches Eiweiß und ungesättigte Fette."
+    },
+    {
+      "id": 252,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Staudensellerie",
+        "Forelle",
+        "Frischkäse natur",
+        "Dill",
+        "Zitrone"
+      ],
+      "situation": "Sellerieschiffchen mit Forellen-Dill-Aufstrich",
+      "satiety": "mittel",
+      "variants": "Schnittlauch statt Dill.",
+      "reason": "Forelle liefert hochwertiges Eiweiß und langkettige Omega-3-Fettsäuren."
+    },
+    {
+      "id": 253,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Staudensellerie",
+        "Tomaten",
+        "Tomatenmark",
+        "Mandeln",
+        "Rotweinessig",
+        "Paprikapulver geräuchert",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Gegrillter Staudensellerie mit Tomaten-Mandel-Dip",
+      "satiety": "mittel",
+      "variants": "Haselnüsse statt Mandeln.",
+      "reason": "Tomatenmark enthält konzentriertes Lycopin. Das Fett aus Mandeln und Öl erleichtert dessen Aufnahme."
+    },
+    {
+      "id": 254,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Kohlrabi",
+        "Parmesan",
+        "Vollkornpaniermehl",
+        "Olivenöl extra vergine",
+        "Knoblauch",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Kohlrabistifte mit Parmesan-Knusperdip",
+      "satiety": "mittel",
+      "variants": "Knoblauchpulver statt Knoblauch.",
+      "reason": "Roher Kohlrabi liefert Vitamin C, Parmesan steuert Calcium und Eiweiß bei."
+    },
+    {
+      "id": 255,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Kohlrabi",
+        "Grüne Erbsen",
+        "Minze",
+        "Zitrone",
+        "Hüttenkäse"
+      ],
+      "situation": "Kohlrabi-Ravioli mit Erbsen-Minz-Aufstrich",
+      "satiety": "mittel",
+      "variants": "Basilikum statt Minze.",
+      "reason": "Die Erbsen liefern Ballaststoffe und ergänzen das Milcheiweiß des Hüttenkäses durch pflanzliches Eiweiß."
+    },
+    {
+      "id": 256,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Kohlrabi",
+        "Gelbe Linsen",
+        "Kurkuma",
+        "Ingwer",
+        "Kreuzkümmel",
+        "Rapsöl",
+        "Limette"
+      ],
+      "situation": "Warme Kohlrabi-Pommes mit Curry-Linsen-Dip",
+      "satiety": "hoch",
+      "variants": "Rote Linsen statt Gelbe Linsen.",
+      "reason": "Linsen bringen sättigendes Eiweiß und komplexe Kohlenhydrate in die Gemüsemahlzeit."
+    },
+    {
+      "id": 257,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Gurke",
+        "Feta",
+        "Naturjoghurt",
+        "Minze",
+        "Zitrone"
+      ],
+      "situation": "Gurkenstifte mit Feta-Minz-Dip",
+      "satiety": "mittel",
+      "variants": "Dill statt Minze.",
+      "reason": "Gurke trägt zur Flüssigkeitszufuhr bei. Feta und Joghurt liefern Calcium."
+    },
+    {
+      "id": 258,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Gurke",
+        "Tofu",
+        "Sesam",
+        "Nori",
+        "Limette",
+        "Ingwer"
+      ],
+      "situation": "Gurkenröllchen mit Sesam-Tofu-Creme und Nori",
+      "satiety": "mittel",
+      "variants": "Hanfsamen statt Sesam.",
+      "reason": "Tofu liefert pflanzliches Eiweiß, Sesam ergänzt ungesättigte Fettsäuren."
+    },
+    {
+      "id": 259,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Gurke",
+        "Mango",
+        "Chili",
+        "Rote Zwiebel",
+        "Limette",
+        "Koriandergrün"
+      ],
+      "situation": "Gurkenscheiben mit Mango-Chili-Salsa",
+      "satiety": "gering",
+      "variants": "Petersilie statt Koriandergrün.",
+      "reason": "Die leichte Kombination liefert Wasser aus der Gurke und Vitamin C aus Mango und Limette."
+    },
+    {
+      "id": 260,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rettich",
+        "Hühnerei",
+        "Skyr",
+        "Schnittlauch",
+        "Dijon-Senf"
+      ],
+      "situation": "Rettichscheiben mit Schnittlauch-Ei-Dip",
+      "satiety": "mittel",
+      "variants": "Kresse statt Schnittlauch.",
+      "reason": "Ei und Skyr liefern Eiweiß. Die typische Schärfe des Rettichs stammt von Senfölen."
+    },
+    {
+      "id": 261,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rettich",
+        "Miso",
+        "Walnüsse",
+        "Limette",
+        "Frühlingszwiebel"
+      ],
+      "situation": "Rettichfächer mit Miso-Walnuss-Dip",
+      "satiety": "mittel",
+      "variants": "Erdnüsse statt Walnüsse.",
+      "reason": "Walnüsse ergänzen die ballaststoffreiche Rohkost um Alpha-Linolensäure."
+    },
+    {
+      "id": 262,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Rettich",
+        "Kichererbsenmehl",
+        "Frühlingszwiebel",
+        "Rapsöl",
+        "Tomaten",
+        "Koriandergrün",
+        "Kreuzkümmel"
+      ],
+      "situation": "Warme Rettichküchlein mit Tomaten-Koriander-Dip",
+      "satiety": "hoch",
+      "variants": "Petersilie statt Koriandergrün.",
+      "reason": "Kichererbsenmehl liefert neben Stärke auch Eiweiß und Ballaststoffe."
+    },
+    {
+      "id": 263,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Fenchelknolle",
+        "Orange",
+        "Oliven",
+        "Mandeln",
+        "Petersilie",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Fenchelschiffchen mit Orangen-Oliven-Tapenade",
+      "satiety": "mittel",
+      "variants": "Walnüsse statt Mandeln.",
+      "reason": "Fenchel und Orange liefern Vitamin C und Ballaststoffe. Oliven bringen vorwiegend einfach ungesättigte Fette mit."
+    },
+    {
+      "id": 264,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Fenchelknolle",
+        "Kichererbsen",
+        "Safran",
+        "Zitrone",
+        "Olivenöl extra vergine",
+        "Knoblauch"
+      ],
+      "situation": "Ofenfenchel mit Safran-Kichererbsen-Dip",
+      "satiety": "hoch",
+      "variants": "Weiße Bohnen statt Kichererbsen.",
+      "reason": "Vitamin C aus Zitronensaft unterstützt die Aufnahme von pflanzlichem Eisen aus Kichererbsen."
+    },
+    {
+      "id": 265,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Fenchelknolle",
+        "Krabben",
+        "Quark",
+        "Estragon",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Fenchelspalten mit Estragon-Krabbencreme",
+      "satiety": "mittel",
+      "variants": "Dill statt Estragon.",
+      "reason": "Krabben und Quark liefern Eiweiß, der rohe Fenchel ergänzt Ballaststoffe."
+    },
+    {
+      "id": 266,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Blumenkohl",
+        "Haselnüsse",
+        "Sesam",
+        "Kreuzkümmel",
+        "Koriandersamen",
+        "Olivenöl extra vergine",
+        "Salz"
+      ],
+      "situation": "Blumenkohlröschen mit Haselnuss-Dukkah und Olivenöl",
+      "satiety": "mittel",
+      "variants": "Mandeln statt Haselnüsse.",
+      "reason": "Haselnüsse und Sesam liefern ungesättigte Fettsäuren, die Röschen Vitamin C."
+    },
+    {
+      "id": 267,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Blumenkohl",
+        "Haferflocken",
+        "Hühnerei",
+        "Paprika rot",
+        "Feta",
+        "Oregano",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Blumenkohlröschen in Haferkruste mit Paprika-Feta-Dip",
+      "satiety": "hoch",
+      "variants": "Thymian statt Oregano.",
+      "reason": "Hafer ergänzt die Gemüsefasern um Beta-Glucane. Feta und Ei tragen zur Sättigung bei."
+    },
+    {
+      "id": 268,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Blumenkohl",
+        "Leinsamen geschrotet",
+        "Kurkuma",
+        "Naturjoghurt",
+        "Ingwer",
+        "Schwarzer Pfeffer"
+      ],
+      "situation": "Gedämpfte Blumenkohlröschen mit Kurkuma-Leinsamen-Dip",
+      "satiety": "mittel",
+      "variants": "Skyr statt Naturjoghurt.",
+      "reason": "Geschrotete Leinsamen liefern Ballaststoffe und Alpha-Linolensäure, Joghurt ergänzt Calcium."
+    },
+    {
+      "id": 269,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Brokkoli",
+        "Olivenöl extra vergine",
+        "Vollkornpaniermehl",
+        "Chili",
+        "Knoblauchpulver",
+        "Oregano",
+        "Salz"
+      ],
+      "situation": "Brokkoliröschen mit Chili-Kräuter-Öl und Vollkornbröseln",
+      "satiety": "mittel",
+      "variants": "Rosmarin statt Oregano.",
+      "reason": "Brokkoli enthält Folat und Ballaststoffe. Olivenöl steuert vorwiegend einfach ungesättigte Fettsäuren bei."
+    },
+    {
+      "id": 270,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Brokkoli",
+        "Kartoffeln",
+        "Weiße Bohnen",
+        "Rosmarin",
+        "Knoblauch",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Brokkoliröschen mit Kartoffel-Rosmarin-Dip und weißen Bohnen",
+      "satiety": "hoch",
+      "variants": "Salbei statt Rosmarin.",
+      "reason": "Kartoffeln liefern Stärke, weiße Bohnen Eiweiß und Ballaststoffe. Zusammen machen sie den Dip sättigend."
+    },
+    {
+      "id": 271,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Brokkoli",
+        "Avocado",
+        "Meerrettich",
+        "Limette",
+        "Kresse"
+      ],
+      "situation": "Kalte Brokkoliröschen mit Avocado-Meerrettich-Dip",
+      "satiety": "mittel",
+      "variants": "Brunnenkresse statt Kresse.",
+      "reason": "Avocado bringt einfach ungesättigte Fette mit. Brokkoli und Kresse ergänzen die Mahlzeit um Senfölglykoside."
+    },
+    {
+      "id": 272,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Weißkohl",
+        "Kidneybohnen",
+        "Kreuzkümmel",
+        "Tomatenmark",
+        "Chili",
+        "Rotweinessig"
+      ],
+      "situation": "Weißkohlblätter mit Kreuzkümmel-Bohnen-Aufstrich",
+      "satiety": "mittel",
+      "variants": "Schwarze Bohnen statt Kidneybohnen.",
+      "reason": "Kidneybohnen und Weißkohl liefern unterschiedliche Ballaststoffe. Die Bohnen steuern zusätzlich Eiweiß bei."
+    },
+    {
+      "id": 273,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Weißkohl",
+        "Buchweizen",
+        "Hühnerei",
+        "Rapsöl",
+        "Apfel mit Schale",
+        "Dijon-Senf",
+        "Quark"
+      ],
+      "situation": "Weißkohlpuffer mit Apfel-Senf-Dip",
+      "satiety": "hoch",
+      "variants": "Birne mit Schale statt Apfel mit Schale.",
+      "reason": "Buchweizen liefert komplexe Kohlenhydrate, Ei und Quark ergänzen Eiweiß."
+    },
+    {
+      "id": 274,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Weißkohl",
+        "Grapefruit",
+        "Tahini",
+        "Olivenöl extra vergine",
+        "Petersilie"
+      ],
+      "situation": "Geröstete Weißkohlspalten mit Grapefruit-Tahini-Dip",
+      "satiety": "mittel",
+      "variants": "Orange statt Grapefruit.",
+      "reason": "Tahini liefert ungesättigte Fettsäuren. Grapefruit ergänzt das Kohlgericht um Vitamin C."
+    },
+    {
+      "id": 275,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rotkohl",
+        "Birne mit Schale",
+        "Walnüsse",
+        "Frischkäse natur",
+        "Thymian"
+      ],
+      "situation": "Rotkohlblätter mit Birnen-Walnuss-Creme",
+      "satiety": "mittel",
+      "variants": "Pekannüsse statt Walnüsse.",
+      "reason": "Rotkohl enthält violette Pflanzenfarbstoffe, die Anthocyane. Walnüsse ergänzen Alpha-Linolensäure."
+    },
+    {
+      "id": 276,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Rotkohl",
+        "Sauerkirschen",
+        "Ziegenkäse",
+        "Rapsöl",
+        "Rosmarin"
+      ],
+      "situation": "Rotkohlspalten aus dem Ofen mit Sauerkirsch-Ziegenkäse-Dip",
+      "satiety": "mittel",
+      "variants": "Thymian statt Rosmarin.",
+      "reason": "Rotkohl und Sauerkirschen liefern Anthocyane. Ziegenkäse steuert Calcium bei."
+    },
+    {
+      "id": 277,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Rotkohl",
+        "Reispapier",
+        "Naturreis",
+        "Edamame",
+        "Cashews",
+        "Limette",
+        "Ingwer"
+      ],
+      "situation": "Rotkohl-Sommerrollen mit Reis und Cashew-Dip",
+      "satiety": "hoch",
+      "variants": "Erdnüsse statt Cashews.",
+      "reason": "Edamame liefern Eiweiß und Ballaststoffe, Naturreis ergänzt komplexe Kohlenhydrate."
+    },
+    {
+      "id": 278,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Spitzkohl",
+        "Kürbiskerne",
+        "Kürbiskernöl",
+        "Hüttenkäse",
+        "Kresse"
+      ],
+      "situation": "Spitzkohlherzen mit Kürbiskern-Kresse-Dip",
+      "satiety": "mittel",
+      "variants": "Schnittlauch statt Kresse.",
+      "reason": "Spitzkohl liefert Vitamin C, Kürbiskerne ergänzen Magnesium und Hüttenkäse liefert Eiweiß."
+    },
+    {
+      "id": 279,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Spitzkohl",
+        "Aprikosen",
+        "Chili",
+        "Knoblauch",
+        "Koriandersamen",
+        "Kreuzkümmel",
+        "Olivenöl extra vergine"
+      ],
+      "situation": "Gegrillter Spitzkohl mit Aprikosen-Harissa-Dip",
+      "satiety": "mittel",
+      "variants": "Pfirsiche statt Aprikosen.",
+      "reason": "Aprikosen tragen Beta-Carotin bei. Das Olivenöl unterstützt die Aufnahme dieses Pflanzenfarbstoffs."
+    },
+    {
+      "id": 280,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Spitzkohl",
+        "Champignons",
+        "Hirse",
+        "Schalotte",
+        "Rapsöl",
+        "Skyr",
+        "Schnittlauch"
+      ],
+      "situation": "Spitzkohlpäckchen mit Pilzen, Hirse und Schnittlauchdip",
+      "satiety": "hoch",
+      "variants": "Austernpilze statt Champignons.",
+      "reason": "Hirse liefert Stärke und Magnesium, Skyr ergänzt Eiweiß. Spitzkohl und Pilze tragen Ballaststoffe bei."
+    },
+    {
+      "id": 281,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Chinakohl",
+        "Lachs",
+        "Dill",
+        "Dijon-Senf",
+        "Griechischer Joghurt",
+        "Zitrone"
+      ],
+      "situation": "Chinakohlschiffchen mit Lachs und Dill-Senf-Dip",
+      "satiety": "mittel",
+      "variants": "Forelle statt Lachs.",
+      "reason": "Lachs liefert langkettige Omega-3-Fettsäuren und Eiweiß. Chinakohl ergänzt die Mahlzeit um Ballaststoffe."
+    },
+    {
+      "id": 282,
+      "date": "2026-12-09",
+      "mealType": "warm",
+      "ingredients": [
+        "Chinakohl",
+        "Pflaumen",
+        "Sesam",
+        "Ingwer",
+        "Chili",
+        "Rapsöl",
+        "Rotweinessig"
+      ],
+      "situation": "Gebratener Chinakohl mit Pflaumen-Sesam-Dip",
+      "satiety": "mittel",
+      "variants": "Zwetschgen statt Pflaumen.",
+      "reason": "Chinakohl und Pflaumen liefern Pflanzenfasern, Sesam und Rapsöl bringen ungesättigte Fette mit."
+    },
+    {
+      "id": 283,
+      "date": "2026-12-09",
+      "mealType": "kalt",
+      "ingredients": [
+        "Chinakohl",
+        "Hähnchenbrust",
+        "Vollkornnudeln",
+        "Basilikum",
+        "Limette",
+        "Cashews",
+        "Knoblauch"
+      ],
+      "situation": "Chinakohl-Wickel mit Hähnchen und Basilikum-Limetten-Dip",
+      "satiety": "hoch",
+      "variants": "Koriandergrün statt Basilikum.",
+      "reason": "Hähnchenbrust liefert mageres Eiweiß. Die Vollkornnudeln ergänzen Stärke und Ballaststoffe."
     }
   ],
   "sources": [
@@ -9981,6 +10665,12 @@ window.APP_DATA = {
       "name": "Bundeslebensmittelschlüssel – Steckrübe roh",
       "url": "https://blsdb.prod.se.ble.de/food?foodId=37930&token=DG6E-J1J9-JHI8-Q1G6-2I5D-6F5C-62FV-3O37",
       "purpose": "Nährwerte je 100 g für Steckrübe (Referenzwerte)"
+    },
+    {
+      "id": 31,
+      "name": "Bundeslebensmittelschlüssel – Spitzkohl roh",
+      "url": "https://blsdb.de/food?foodId=38538&token=F8OX-I4VR-88NR-3TEA-YCZ6-HD9L-0GVN-YF38",
+      "purpose": "Nährwerte je 100 g für Spitzkohl (Referenzwerte)"
     }
   ]
 };
